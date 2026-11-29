@@ -147,9 +147,9 @@ A.EV=x([A.bUy,A.bUX,A.bUT,A.bUD,A.bUg,A.bUN,A.bUr,A.bUS,A.bUF,A.bUf,A.bUk,A.bUl,
 A.bUp=new B.du("tool","\u0637\u0648\u0644 \u0627\u0644\u0644\u0628\u0627\u0633","\u0645\u0646 \u0627\u0644\u0648\u0633\u0637 \u0644\u0644\u0623\u0631\u0636")
 A.bUA=new B.du("kom","\u0627\u0644\u0631\u062f\u0646","\u0637\u0648\u0644 \u0627\u0644\u0631\u062f\u0646")
 A.bUJ=new B.du("raqaba","\u0627\u0644\u064a\u0627\u062e\u0629","\u0645\u062d\u064a\u0637 \u0627\u0644\u0631\u0642\u0628\u0629")
-A.bXy={sirwal:0,bantalon:1,bantalon_f:2,skirt:3,maawaz:4,wizar:5}
-A.cfi=new C.cY(A.bXy,6,C.a9("cY<d>"))
+A.bXz={sirwal:0,bantalon:1,bantalon_f:2,skirt:3,maawaz:4,wizar:5}
+A.cfi=new C.cY(A.bXz,6,C.a9("cY<d>"))
 A.cP5=new C.e("item-fabric-reserved",C.a9("e<d>"))
 A.aeL=new C.B("\u0627\u0644\u0642\u0645\u0627\u0634 \u0645\u062d\u062c\u0648\u0632 \u0645\u0646 \u0627\u0644\u0645\u062e\u0632\u0648\u0646\u060c \u0648\u064a\u064f\u062e\u0635\u0645 \u0639\u0646\u062f \xab\u0635\u0631\u0641 \u0627\u0644\u0642\u0645\u0627\u0634\xbb \u0641\u064a \u0627\u0644\u0645\u0634\u063a\u0644",null,D.ay,null,null,null,null,null,null,null,null,null,null,null,null,null,A.cP5)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"dUb","d_X",()=>D.b6.$1$1(new B.cQD(),y.o))})()};
-(a=>{a["rPGKXwI9vc5L+jbnUVrXDzKamZ8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["2wOdLr4jp6kG5lhjIYjfzlDxbk8="]=a.current})($__dart_deferred_initializers__);

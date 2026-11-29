@@ -143,16 +143,16 @@ break
 case 6:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
 return A.k($async$u2,w)},
-GC(d){return this.bpC(d)},
+GD(d){return this.bpC(d)},
 bpC(d){var x=0,w=A.l(y.H),v=1,u=[],t=[],s=this,r,q,p,o
-var $async$GC=A.h(function(e,f){if(e===1){u.push(f)
+var $async$GD=A.h(function(e,f){if(e===1){u.push(f)
 x=v}for(;;)switch(x){case 0:s.l(new C.cwa(s))
 v=3
 q=s.gF()
 x=6
-return A.c(q.m(0,$.es(),y.k).aNb(q.m(0,$.a3(),y.Y).d,d),$async$GC)
+return A.c(q.m(0,$.es(),y.k).aNb(q.m(0,$.a3(),y.Y).d,d),$async$GD)
 case 6:x=7
-return A.c(s.u2(),$async$GC)
+return A.c(s.u2(),$async$GD)
 case 7:t.push(5)
 x=4
 break
@@ -172,26 +172,26 @@ x=t.pop()
 break
 case 5:return A.j(null,w)
 case 1:return A.i(u.at(-1),w)}})
-return A.k($async$GC,w)},
-FA(d,e){return this.bcV(d,e)},
+return A.k($async$GD,w)},
+FB(d,e){return this.bcV(d,e)},
 bcV(d,e){var x=0,w=A.l(y.H),v=this,u,t,s
-var $async$FA=A.h(function(f,g){if(f===1)return A.i(g,w)
-for(;;)switch(x){case 0:t=e==="cutting"?D.bTb:D.bRA
+var $async$FB=A.h(function(f,g){if(f===1)return A.i(g,w)
+for(;;)switch(x){case 0:t=e==="cutting"?D.bTc:D.bRC
 s=v.c
 s.toString
 x=2
-return A.c(A.eK(null,new C.cw4(e,t),s,!0,!0,!1,null,!0,y.N),$async$FA)
+return A.c(A.eK(null,new C.cw4(e,t),s,!0,!0,!1,null,!0,y.N),$async$FB)
 case 2:u=g
 x=u!=null?3:4
 break
 case 3:x=5
-return A.c(v.Fz(d,e,u),$async$FA)
+return A.c(v.FA(d,e,u),$async$FB)
 case 5:case 4:return A.j(null,w)}})
-return A.k($async$FA,w)},
-Fz(d,e,f){return this.bcP(d,e,f)},
-a8J(d,e){return this.Fz(d,e,null)},
+return A.k($async$FB,w)},
+FA(d,e,f){return this.bcP(d,e,f)},
+a8J(d,e){return this.FA(d,e,null)},
 bcP(d,e,f){var x=0,w=A.l(y.H),v=1,u=[],t=[],s=this,r,q,p,o,n,m,l,k
-var $async$Fz=A.h(function(g,h){if(g===1){u.push(h)
+var $async$FA=A.h(function(g,h){if(g===1){u.push(h)
 x=v}for(;;)switch(x){case 0:s.l(new C.cw5(s))
 v=3
 o=s.gF()
@@ -202,10 +202,10 @@ m.k(0,"p_order",d.cx)
 m.k(0,"p_status",e)
 if(f!=null)m.k(0,"p_method",f)
 x=6
-return A.c(n.os("tailor_workshop_status",m),$async$Fz)
+return A.c(n.os("tailor_workshop_status",m),$async$FA)
 case 6:E.On(o)
 x=7
-return A.c(s.u2(),$async$Fz)
+return A.c(s.u2(),$async$FA)
 case 7:o=s.c
 if(o!=null){o=o.V(y.q).f
 r=null
@@ -234,7 +234,7 @@ x=t.pop()
 break
 case 5:return A.j(null,w)
 case 1:return A.i(u.at(-1),w)}})
-return A.k($async$Fz,w)},
+return A.k($async$FA,w)},
 G(d){var x,w,v,u,t=this,s=null,r=t.gF().C($.a3(),y.Y),q=(r==null?s:r.r)==="owner",p=t.w
 r=y.p
 x=A.a([],r)
@@ -310,23 +310,23 @@ return A.c(A.eK(null,new C.cw9(p,s,d),o,!0,!0,!0,null,null,y.H),$async$NX)
 case 8:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
 return A.k($async$NX,w)},
-Ek(d,e){return this.aVw(d,e)},
+El(d,e){return this.aVw(d,e)},
 aVw(d,e){var x=0,w=A.l(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j
-var $async$Ek=A.h(function(f,g){if(f===1){t.push(g)
+var $async$El=A.h(function(f,g){if(f===1){t.push(g)
 x=u}for(;;)switch(x){case 0:m=$.Y()
 l=new A.a0(B.J,m)
 k=new A.a0(B.J,m)
 m=s.c
 m.toString
 x=3
-return A.c(A.bS(null,null,!0,null,new C.cvO(e,d,l,k),m,null,!0,!0,y.y),$async$Ek)
+return A.c(A.bS(null,null,!0,null,new C.cvO(e,d,l,k),m,null,!0,!0,y.y),$async$El)
 case 3:o=g
 r=A.bG(l.a.a)
 if(o!==!0||r==null||r<=0){x=1
 break}u=5
 m=s.gF()
 x=8
-return A.c(m.m(0,$.es(),y.k).bMA(m.m(0,$.a3(),y.Y).d,d.a,e,r,B.f.E(k.a.a)),$async$Ek)
+return A.c(m.m(0,$.es(),y.k).bMA(m.m(0,$.a3(),y.Y).d,d.a,e,r,B.f.E(k.a.a)),$async$El)
 case 8:q=g
 if(s.c!=null)s.l(new C.cvP(s,q))
 u=2
@@ -344,15 +344,15 @@ case 4:x=2
 break
 case 7:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
-return A.k($async$Ek,w)},
-EU(){var x=0,w=A.l(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
-var $async$EU=A.h(function(a1,a2){if(a1===1){t.push(a2)
+return A.k($async$El,w)},
+EV(){var x=0,w=A.l(y.H),v,u=2,t=[],s=this,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,a0
+var $async$EV=A.h(function(a1,a2){if(a1===1){t.push(a2)
 x=u}for(;;)switch(x){case 0:g=s.gF()
 f=g.m(0,$.es(),y.k)
 e=null
 u=4
 x=7
-return A.c(f.bMC(g.m(0,$.a3(),y.Y).d),$async$EU)
+return A.c(f.bMC(g.m(0,$.a3(),y.Y).d),$async$EV)
 case 7:e=a2
 u=2
 x=6
@@ -380,7 +380,7 @@ h=A.e8(h)}else h=""
 m.k(0,i,new A.a0(new A.aR(h,B.a9,B.a2),$.Y()))}l=s.c
 l.toString
 x=8
-return A.c(A.bS(null,null,!0,null,new C.cvY(m),l,null,!0,!0,y.y),$async$EU)
+return A.c(A.bS(null,null,!0,null,new C.cvY(m),l,null,!0,!0,y.y),$async$EV)
 case 8:if(a2!==!0){x=1
 break}n=A.G(n,y.S)
 for(m=new A.d6(m,m.$ti.i("d6<1,2>")).gS(0);m.q();){r=m.d
@@ -392,7 +392,7 @@ l.toString
 n.k(0,k,l)}}q=n
 u=10
 x=13
-return A.c(f.aNc(g.m(0,$.a3(),y.Y).d,q),$async$EU)
+return A.c(f.aNc(g.m(0,$.a3(),y.Y).d,q),$async$EV)
 case 13:g=s.c
 if(g!=null)g.V(y.q).f.aG(D.chR)
 u=2
@@ -410,7 +410,7 @@ case 9:x=2
 break
 case 12:case 1:return A.j(v,w)
 case 2:return A.i(t.at(-1),w)}})
-return A.k($async$EU,w)},
+return A.k($async$EV,w)},
 bp0(d,e){var x,w,v,u,t,s,r,q=this,p=null,o=d.cx,n=y.O,m=d.f
 m=A.ao(A.f((m==null?"":m)+" \xb7 \u0637\u0644\u0628 "+d.cy,p,p,p,p,B.bV,p,p),1,p)
 x=e?E.Cv(d.fr):C.dJO(d)
@@ -499,7 +499,7 @@ C.cw6.prototype={
 $0(){return this.a.as=!1},
 $S:0}
 C.cw_.prototype={
-$0(){return this.a.GC(!1)},
+$0(){return this.a.GD(!1)},
 $S:0}
 C.cvV.prototype={
 $0(){return this.a.NX(this.b)},
@@ -525,11 +525,11 @@ o.push(A.cL(!1,r,!0,r,!0,r,r,r,!0,r,r,r,r,r,r,r,r,!1,r,r,r,r,r,u,r,v,r,A.f(s+w,r
 $S:38}
 C.cw7.prototype={
 $0(){A.L(this.b,!1).b7()
-this.a.Ek(this.c,"invoice")},
+this.a.El(this.c,"invoice")},
 $S:0}
 C.cw8.prototype={
 $0(){A.L(this.b,!1).b7()
-this.a.Ek(this.c,"payment")},
+this.a.El(this.c,"payment")},
 $S:0}
 C.cvO.prototype={
 $1(d){var x,w,v=this,u=null,t=v.a==="payment",s=v.b.b
@@ -565,10 +565,10 @@ C.cvQ.prototype={
 $0(){return this.a.a8J(this.b,"fabric")},
 $S:0}
 C.cvR.prototype={
-$0(){return this.a.FA(this.b,"cutting")},
+$0(){return this.a.FB(this.b,"cutting")},
 $S:0}
 C.cvS.prototype={
-$0(){return this.a.FA(this.b,"sewing")},
+$0(){return this.a.FB(this.b,"sewing")},
 $S:0}
 C.cvT.prototype={
 $0(){return this.a.a8J(this.b,"finishing")},
@@ -581,8 +581,8 @@ $1(d){return this.a.Q.h(0,d)!=null},
 $S:8};(function installTearOffs(){var x=a._instance_0u,w=a._instance_1u
 var v
 x(v=C.ael.prototype,"gawK","u2",0)
-w(v,"gbpB","GC",1)
-x(v,"gb2_","EU",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+w(v,"gbpB","GD",1)
+x(v,"gb2_","EV",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(C.FK,A.it)
 x(C.ael,A.iK)
 w(A.hP,[C.cw0,C.cw1,C.cw2,C.cwa,C.cwb,C.cw3,C.cw5,C.cw6,C.cw_,C.cvV,C.cw7,C.cw8,C.cvM,C.cvN,C.cvP,C.cvW,C.cvX,C.cvQ,C.cvR,C.cvS,C.cvT,C.cvU])
@@ -595,9 +595,9 @@ D.aID=new A.c2("\u0643\u0644 \u0637\u0644\u0628 \xab\u0623\u064f\u0631\u0633\u06
 D.aIN=new A.c2("\xab\u0627\u0644\u062e\u064a\u0627\u0637\u0629 \u0641\u064a \u0627\u0644\u0645\u0634\u063a\u0644\xbb: \u0643\u0644 \u0637\u0644\u0628 \u062a\u0641\u0635\u064a\u0644 \u064a\u064f\u0633\u062c\u064e\u0651\u0644 \u0641\u064a \u0623\u064a \u0641\u0631\u0639 \u064a\u0635\u0644 \u0647\u0646\u0627 \u062a\u0644\u0642\u0627\u0626\u064a\u0627\u064b \u0628\u0645\u0642\u0627\u0633\u0627\u062a\u0647. \u0627\u0644\u0645\u0634\u063a\u0644 \u064a\u062d\u0631\u0651\u0643\u0647: \u0642\u0635 \u2190 \u062e\u064a\u0627\u0637\u0629 \u2190 \xab\u0623\u064f\u0631\u0633\u0644 \u0644\u0644\u0641\u0631\u0639\xbb\u060c \u0648\u0627\u0644\u0641\u0631\u0639 \u064a\u0636\u063a\u0637 \xab\u0648\u0635\u0644 \u0627\u0644\u0641\u0631\u0639\xbb \u0641\u064a\u0635\u064a\u0631 \u062c\u0627\u0647\u0632\u0627\u064b \u0644\u0644\u0632\u0628\u0648\u0646. \u0627\u0644\u0632\u0628\u0648\u0646 \u0648\u0627\u0644\u0639\u0631\u0628\u0648\u0646 \u0648\u0627\u0644\u0628\u0627\u0642\u064a \u064a\u0628\u0642\u0648\u0646 \u0641\u064a \u0627\u0644\u0641\u0631\u0639.",null)
 D.Zs=x([],A.a9("x<D7>"))
 D.bXE={single:0,group:1}
-D.bRA=new A.ah(D.bXE,["\u062e\u064a\u0627\u0637\u0629 \u0641\u0631\u062f\u064a\u0629","\u062e\u064a\u0627\u0637\u0629 \u062c\u0645\u0627\u0639\u064a\u0629"],y.w)
-D.bXn={manual:0,machine:1}
-D.bTb=new A.ah(D.bXn,["\u064a\u062f\u0648\u064a","\u0622\u0644\u064a (\u0645\u0643\u064a\u0646\u0629 \u0642\u0635)"],y.w)
+D.bRC=new A.ah(D.bXE,["\u062e\u064a\u0627\u0637\u0629 \u0641\u0631\u062f\u064a\u0629","\u062e\u064a\u0627\u0637\u0629 \u062c\u0645\u0627\u0639\u064a\u0629"],y.w)
+D.bXo={manual:0,machine:1}
+D.bTc=new A.ah(D.bXo,["\u064a\u062f\u0648\u064a","\u0622\u0644\u064a (\u0645\u0643\u064a\u0646\u0629 \u0642\u0635)"],y.w)
 D.cva=new A.B("\u062d\u064f\u0641\u0638\u062a \u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u2713",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.chR=new A.eT(D.cva,null,null,null,null,null,null,null,null,null,null,null,null,B.a4,!1,null,null,null,B.w,null)
 D.cjn=new A.wA("\u062d\u0633\u0627\u0628 \u0627\u0644\u0641\u0631\u0648\u0639",null,null,null,null,null)
@@ -625,4 +625,4 @@ D.cRH=new A.e("ws-prices-save",y.O)
 D.cSa=new A.e("ws-due-note",y.O)
 D.cUW=new A.e("ws-due-save",y.O)
 D.cVm=new A.e("ws-add-payment",y.O)})()};
-(a=>{a["4DO47PRmnrCCrVyEqpYRpvmLAHU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["6vIKDqh73gpnZ+pzz3j3Eo2bF3c="]=a.current})($__dart_deferred_initializers__);
