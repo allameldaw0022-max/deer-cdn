@@ -2,7 +2,7 @@
 $__dart_deferred_initializers__.current=function(a,b,c,$){var B,A
 B=c[0]
 A=c[93]
-var z=a.updateTypes([]);(function constants(){A.aFF=new B.bv(59011,"MaterialIcons",!1)
-A.OK=new B.aP(A.aFF,null,null,null,null,null)
-A.aeT=new B.A("\u0637\u0644\u0628 \u062c\u062f\u064a\u062f",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["5NNlVj7vQ00SgbSqY/ucz4uDhyU="]=a.current})($__dart_deferred_initializers__);
+var z=a.updateTypes([]);(function constants(){A.aFQ=new B.bv(59011,"MaterialIcons",!1)
+A.ON=new B.aP(A.aFQ,null,null,null,null,null)
+A.aeV=new B.A("\u0637\u0644\u0628 \u062c\u062f\u064a\u062f",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["HS0E6QHWROE7qOMthDS5dwL7uBE="]=a.current})($__dart_deferred_initializers__);
