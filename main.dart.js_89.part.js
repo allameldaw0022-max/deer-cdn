@@ -9,6 +9,6 @@ return y.length>=6?A.e8("tel:"+y,0,null):null}},B
 A=c[0]
 C=a.updateHolder(c[50],C)
 B=c[97]
-var z=a.updateTypes([]);(function constants(){B.aG_=new A.bv(61210,"MaterialIcons",!1)
-B.DG=new A.aP(B.aG_,null,null,null,null,null)})()};
-(a=>{a["ftvRzhTl03Edts+BHH5krUubbQk="]=a.current})($__dart_deferred_initializers__);
+var z=a.updateTypes([]);(function constants(){B.aG4=new A.bv(61210,"MaterialIcons",!1)
+B.DG=new A.aQ(B.aG4,null,null,null,null,null)})()};
+(a=>{a["3jGhvr+DJvJSVuP8VC53LU4MnzQ="]=a.current})($__dart_deferred_initializers__);
