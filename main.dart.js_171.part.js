@@ -3,5 +3,5 @@ $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
 B=c[56]
 var z=a.updateTypes([])
-A.i5(b.typeUniverse,JSON.parse('{"J_":{"T":[],"n":[]}}'));(function constants(){B.MO=new A.ar(0,16,0,16)})()};
-(a=>{a["5yTUpsppsKASeipvbuOjl+BNQds="]=a.current})($__dart_deferred_initializers__);
+A.i6(b.typeUniverse,JSON.parse('{"J2":{"T":[],"n":[]}}'));(function constants(){B.MP=new A.ap(0,16,0,16)})()};
+(a=>{a["BSEBz4Pm1lXlsjki0fnxxvyyQtQ="]=a.current})($__dart_deferred_initializers__);
