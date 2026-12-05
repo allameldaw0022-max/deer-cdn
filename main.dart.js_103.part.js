@@ -1,7 +1,9 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var B,A
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A
 B=c[0]
-A=c[80]
-var z=a.updateTypes([]);(function constants(){A.aGZ=new B.bD(62328,"MaterialIcons",!1)
-A.uT=new B.aS(A.aGZ,null,null,null,null,null)})()};
-(a=>{a["XTeXvW3jy5qJAH/CTM7nbJaAYg8="]=a.current})($__dart_deferred_initializers__);
+C=c[2]
+A=c[106]
+var z=a.updateTypes([]);(function constants(){A.Iv=new B.z("\u0625\u0644\u063a\u0627\u0621",null,C.mp,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+A.coI=new B.P(!0,C.aa,null,null,null,null,12,C.a5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+A.ag2=new B.z("\u0645\u0644\u063a\u0627\u0629",null,A.coI,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["rTwbP77gcBxakysgvEEikga7kHQ="]=a.current})($__dart_deferred_initializers__);
