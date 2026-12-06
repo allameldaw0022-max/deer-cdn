@@ -1,8 +1,8 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-CM(d){d.a4($.d8Y())
-d.a4($.Pd())
-d.a4($.aiK())
+CN(d){d.a4($.d8Y())
+d.a4($.Pe())
+d.a4($.aiL())
 d.a4($.d8X())},
 cVZ:function cVZ(){},
 cW5:function cW5(){},
@@ -145,7 +145,7 @@ x=p.f
 if(x!=null&&p.a.c===x)B.e.v(l,A.a([B.A,A.aP(o,B.O,!1,o,!0,B.v,o,A.aQ(),p.r,o,o,o,o,o,2,D.aLf,B.D,!0,o,!0,o,!1,o,B.Y,o,o,o,D.cJo,o,B.am,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,B.W,o,o,o,o,o,o,o,o,o,o,o,o,!0,B.X,o,B.Z,o,o,o,o)],m))
 if(p.w)B.e.v(l,A.a([B.A,A.aP(o,B.O,!1,o,!0,B.v,o,A.aQ(),p.x,o,o,o,o,o,2,D.aL_,B.D,!0,o,!0,o,!1,o,B.Y,o,o,o,D.cNu,o,B.bU,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,B.W,o,o,o,o,o,o,o,o,o,o,o,o,!0,B.X,o,B.Z,o,o,o,o)],m))
 w=p.a
-B.e.v(l,A.a([B.S,A.jA("\u0646\u0642\u062f\u0627\u064b",!1,B.cg,o,new C.cWS(w,e),"",!1,w.a)],m))
+B.e.v(l,A.a([B.S,A.jB("\u0646\u0642\u062f\u0627\u064b",!1,B.cg,o,new C.cWS(w,e),"",!1,w.a)],m))
 l.push(B.A)
 v=p.z
 l.push(A.aP(o,B.O,!1,o,!0,B.v,o,A.aQ(),v,o,o,o,o,o,2,E.v3,B.D,!0,o,!0,o,!1,o,B.Y,o,o,o,o,o,o,o,o,o,1,o,o,!1,"\u2022",o,o,o,o,o,!1,o,o,!1,o,!0,o,B.W,o,o,o,o,o,o,o,o,o,o,o,o,!0,B.X,o,B.Z,o,o,o,o))
@@ -205,7 +205,7 @@ t=B.f.D(q.r.a.a)
 if(t.length===0)t=null
 s=v.c
 r=A.eq(A.dz(B.f.D(q.w.a.a)),null)
-x.Y(new A.aMk([p,v.b,s,w,u,t,r]))},
+x.Y(new A.aMl([p,v.b,s,w,u,t,r]))},
 $S:0}
 C.cWM.prototype={
 $0(){return this.a.d="\u0627\u0643\u062a\u0628 \u0627\u0644\u0645\u0628\u0644\u063a."},
@@ -218,7 +218,7 @@ x(A.iF,[C.cW3,C.cWW])
 x(A.hP,[C.cWQ,C.cWP,C.cWT,C.cWO,C.cWU,C.cWV,C.cWM,C.cWN])
 w(C.f2,A.az)})()
 A.hS(b.typeUniverse,JSON.parse('{"f2":{"az":[],"n":[]}}'))
-var y={u:A.a9("A<n>"),B:A.a9("r<kd>"),d:A.a9("r<jE>"),s:A.a9("r<lz>"),C:A.a9("+amount,date,kind,liters,method,note,odometer(m,b3?,d?,a6?,d,d?,m?)"),o:A.a9("TV"),q:A.a9("e<d>"),n:A.a9("dY?"),v:A.a9("~")};(function constants(){var x=a.makeConstList
+var y={u:A.a9("A<n>"),B:A.a9("r<kd>"),d:A.a9("r<jE>"),s:A.a9("r<lz>"),C:A.a9("+amount,date,kind,liters,method,note,odometer(m,b3?,d?,a6?,d,d?,m?)"),o:A.a9("TW"),q:A.a9("e<d>"),n:A.a9("dY?"),v:A.a9("~")};(function constants(){var x=a.makeConstList
 D.Ds=new A.bD(57815,"MaterialIcons",!1)
 D.aL_=new A.cg(null,null,null,"\u0627\u0644\u0639\u062f\u0627\u062f (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,"\u0643\u0645",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 D.aL4=new A.cg(null,null,null,"\u0627\u0644\u0645\u0628\u0644\u063a",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
@@ -232,7 +232,7 @@ D.cJo=new A.e("money-liters",y.q)
 D.cKZ=new A.e("money-ok",y.q)
 D.cMM=new A.e("money-amount",y.q)
 D.cNu=new A.e("money-odometer",y.q)})();(function lazyInitializers(){var x=a.lazyFinal
-x($,"e2e","Pd",()=>B.aW.$1$1(new C.cVZ(),y.B))
-x($,"e2h","aiK",()=>B.aW.$1$1(new C.cW5(),y.s))
-x($,"e2f","d8X",()=>B.aW.mv(0,new C.cW3(),y.d,A.a9("d")))})()};
-(a=>{a["jrcYUH+LrBXsw2o6cYc1+flCq/4="]=a.current})($__dart_deferred_initializers__);
+x($,"e2f","Pe",()=>B.aW.$1$1(new C.cVZ(),y.B))
+x($,"e2i","aiL",()=>B.aW.$1$1(new C.cW5(),y.s))
+x($,"e2g","d8X",()=>B.aW.mv(0,new C.cW3(),y.d,A.a9("d")))})()};
+(a=>{a["9nCg3DEE8ogyl8AgQAS+HOqS0JM="]=a.current})($__dart_deferred_initializers__);
