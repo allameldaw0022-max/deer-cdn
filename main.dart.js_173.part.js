@@ -2,5 +2,5 @@
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
 B=c[87]
-var z=a.updateTypes([]);(function constants(){B.afo=new A.y("\u0637\u0628\u0627\u0639\u0629 / \u062d\u0641\u0638 PDF",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["n+uuaKxGt8QfymD9qh1QFtxiHKc="]=a.current})($__dart_deferred_initializers__);
+var z=a.updateTypes([]);(function constants(){B.afv=new A.y("\u0637\u0628\u0627\u0639\u0629 / \u062d\u0641\u0638 PDF",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
+(a=>{a["YzqDlXpWy3Bmtp+CD/SdYdMNsAc="]=a.current})($__dart_deferred_initializers__);
