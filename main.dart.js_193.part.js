@@ -102,7 +102,7 @@ t=h.b
 u=A.a([A.as(A.a([u,B.aZ,j.a9y("\u0627\u0644\u0645\u0628\u064a\u0639\u0627\u062a",A.v(t),D.cKB),B.aZ,j.a9y("\u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0637\u0644\u0628",A.v(h.c),D.cP1)],x),B.u,i,B.p,B.q,0,i,i)],x)
 s=h.d
 if(s>0)u.push(new A.M(B.cn,A.f("\u0627\u0644\u0645\u0631\u062a\u062c\u0639\u0627\u062a "+A.v(s)+" \xb7 \u0627\u0644\u0635\u0627\u0641\u064a "+A.v(t-s)+" "+$.q().w,D.d1R,i,i,i,B.a9,i,i),i))
-if(v===0)u.push(D.c12)
+if(v===0)u.push(D.c13)
 else{v=A.a([new A.M(D.pW,A.f("\u0623\u0643\u062b\u0631 \u0627\u0644\u0623\u0635\u0646\u0627\u0641 \u0645\u0628\u064a\u0639\u0627\u064b",i,i,i,i,B.eC,i,i),i)],x)
 t=y.m
 s=A.a([],t)
@@ -240,10 +240,10 @@ var y=(function rtii(){var x=A.a8
 return{S:x("b2()"),m:x("A<+(d,m)>"),p:x("A<n>"),w:x("hk"),y:x("da<d>"),x:x("+(d,m)"),h:x("ax8"),O:x("e<d>"),q:x("m"),G:x("mO?"),Y:x("dY?"),H:x("~")}})();(function constants(){D.avr=new A.dc("\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u0645\u0637\u0639\u0645",B.mI,B.da,null,null)
 D.pW=new A.ar(0,20,0,8)
 D.ayp=new A.ar(2,0,2,0)
-D.bZ9={today:0,yesterday:1,week:2,month:3}
-D.bT0=new A.ai(D.bZ9,["\u0627\u0644\u064a\u0648\u0645","\u0623\u0645\u0633","\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645","\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631"],A.a8("ai<d,d>"))
+D.bZa={today:0,yesterday:1,week:2,month:3}
+D.bT0=new A.ai(D.bZa,["\u0627\u0644\u064a\u0648\u0645","\u0623\u0645\u0633","\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645","\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631"],A.a8("ai<d,d>"))
 D.cEH=new A.y("\u0644\u0627 \u0637\u0644\u0628\u0627\u062a \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0641\u062a\u0631\u0629.",null,B.ab,null,B.aD,null,null,null,null,null,null,null,null,null,null,null,null)
-D.c12=new A.M(B.dF,D.cEH,null)
+D.c13=new A.M(B.dF,D.cEH,null)
 D.coS=new A.Q(!0,null,null,null,null,null,20,B.bO,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cqu=new A.Q(!0,B.j9,null,null,null,null,null,B.a5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cqE=new A.Q(!0,B.aC,null,null,null,null,10,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -255,4 +255,4 @@ D.cNa=new A.e("rr-error",y.O)
 D.cOH=new A.e("rr-peak",y.O)
 D.cP1=new A.e("rr-avg",y.O)
 D.d1R=new A.e("rr-net",y.O)})()};
-(a=>{a["glqhvSP4JA1mjthlDgvr4s6usRQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["dO3gdLUw60f6AfNeO/nXeveledo="]=a.current})($__dart_deferred_initializers__);

@@ -454,7 +454,7 @@ x=A.aw(d,B.at,y.w).w
 x=x.a.a>=1100?760:560
 u=A.a([],v)
 t=$.f_
-if(t!=="tailor"&&t!=="factory"&&t!=="workshop")u.push(D.c1h)
+if(t!=="tailor"&&t!=="factory"&&t!=="workshop")u.push(D.c0L)
 if(j.ghH()!=null&&J.dG(g))u.push(B.b0)
 if(j.gkd()!=null&&J.dG(g))u.push(new A.bv(j.glv(j) instanceof A.ah?y.V.a(j.glv(j)).a:"\u062a\u0639\u0630\u0651\u0631 \u0627\u0644\u062a\u062d\u0645\u064a\u0644.",k))
 if(j.ghH()==null&&J.dG(g)&&j.gkd()==null){t=$.f_
@@ -894,7 +894,7 @@ if($.f_!=="tailor")v=A.v(i.gfv().w)
 else{v=$.q().f
 v=v==="SD"||v==="SS"?"\u0639\u0646\u062f\u0648":"\u0644\u062f\u064a\u0647"
 v=v+" "+i.gfv().z+" \u0642\u0637\u0639\u0629"}v=A.a([new A.k7(A.as(A.a([x,B.cV,new A.fw(1,B.c2,A.N(A.a([w,A.f(v,h,h,h,h,B.rY,h,h)],a1),B.ec,h,B.p,B.q,0,B.t),h)],a1),B.u,h,B.dR,B.q,0,h,h),B.dY,h),B.B],a1)
-if(e===!0){e=A.a([A.bf(E.afP,D.cJd,new C.cyt(i),h),A.jC(D.cBs,D.cNC,new C.cyu(i),h)],a1)
+if(e===!0){e=A.a([A.bf(E.afP,D.cJd,new C.cyt(i),h),A.jC(D.cBt,D.cNC,new C.cyu(i),h)],a1)
 if(i.gfv().e!=="piece")e.push(A.jC(A.f($.f_==="workshop"?"\u0623\u062c\u0631 \u0627\u0644\u064a\u0648\u0645":"\u0627\u0644\u0631\u0627\u062a\u0628",h,h,h,h,h,h,h),D.cVy,new C.cyv(i),h))
 e.push(A.jC(D.cuC,h,new C.cyw(i),h))
 e.push(A.jC(D.czD,h,new C.cyx(i),h))
@@ -1164,7 +1164,7 @@ x=k.d
 if(x!=null)h.push(new A.nm(A.ws(x),B.h6,j,39.68503937007874))
 h=A.h3(A.iq(h,B.co,B.bv),j,B.h5,j,j,B.hL,j)
 x=i.$3$b$size("\u0627\u0644\u0641\u062a\u0631\u0629: \u0645\u0646 "+C.dk3(k.e)+" \u0625\u0644\u0649 "+C.dk3(k.f),!0,11)
-w=g?D.bVf:D.bVX
+w=g?D.bVg:D.bVX
 v=I.bDe(B.fD,0.6)
 u=A.a([new A.fx(k.r,F.k3)],y.s)
 for(t=k.w,s=J.cx(t),r=s.gP(t),q=k.x,p=k.y;r.q();){o=r.gE(r)
@@ -1301,7 +1301,7 @@ m=$.q().f
 m=m==="SD"||m==="SS"?"\u0627\u0644\u0627\u062a\u0646\u064a\u0646":"\u0643\u0644\u0627\u0647\u0645\u0627"
 l=y.N
 v=y.v
-B.e.v(x,A.a([B.aM,n,B.ar,new A.da(A.H(["tailor","\u0627\u0644\u062e\u064a\u0627\u0637\u0629","cutter","\u0627\u0644\u0642\u0635","both",m],l,l),r.a,new C.cRG(r,e),s,v),B.aM,D.cuZ,B.ar,new A.da(D.bVc,r.b,new C.cRH(r,e),s,v)],w))}x.push(B.S)
+B.e.v(x,A.a([B.aM,n,B.ar,new A.da(A.H(["tailor","\u0627\u0644\u062e\u064a\u0627\u0637\u0629","cutter","\u0627\u0644\u0642\u0635","both",m],l,l),r.a,new C.cRG(r,e),s,v),B.aM,D.cuZ,B.ar,new A.da(D.bVd,r.b,new C.cRH(r,e),s,v)],w))}x.push(B.S)
 if(r.b!=="salary"&&r.a!=="cutter")x.push(A.aO(s,B.N,!1,s,!0,B.v,s,A.aQ(),q,s,s,s,s,s,2,A.d6(s,s,s,s,s,s,s,s,s,s,s,s,s,"\u0623\u062c\u0631 \u062e\u064a\u0627\u0637\u0629 \u0627\u0644\u0642\u0637\u0639\u0629 ("+$.q().w+")",s,s,s,s),B.E,!0,s,!0,s,!1,s,B.Z,s,s,s,D.cRp,s,B.an,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.W,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.Y,s,B.a_,s,s,s,s))
 if(r.b!=="salary"&&r.a!=="tailor")B.e.v(x,A.a([B.A,A.aO(s,B.N,!1,s,!0,B.v,s,A.aQ(),p,s,s,s,s,s,2,A.d6(s,s,s,s,s,s,s,s,s,s,s,s,s,"\u0623\u062c\u0631 \u0642\u0635 \u0627\u0644\u0642\u0637\u0639\u0629 ("+$.q().w+")",s,s,s,s),B.E,!0,s,!0,s,!1,s,B.Z,s,s,s,D.cI9,s,B.an,s,s,s,1,s,s,!1,"\u2022",s,s,s,s,s,!1,s,s,!1,s,!0,s,B.W,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.Y,s,B.a_,s,s,s,s)],w))
 if(r.b!=="piece"){q=$.f_
@@ -1730,18 +1730,18 @@ D.aLJ=new A.cf(null,null,null,"\u0646\u0648\u0639 \u0627\u0644\u0635\u0646\u0641
 D.a_6=x([],A.a8("A<BN>"))
 D.bJv=x([],A.a8("A<yV>"))
 D.bSZ=new A.bZ([0,B.hM,1,E.jm,2,E.jm,3,F.O8,4,F.Ob,5,E.Df,6,B.fa],y.m)
-D.bZo={piece:0,salary:1,both:2}
-D.bVc=new A.ai(D.bZo,["\u0628\u0627\u0644\u0642\u0637\u0639\u0629","\u0631\u0627\u062a\u0628","\u0631\u0627\u062a\u0628 + \u0642\u0637\u0639\u0629"],A.a8("ai<d,d>"))
+D.bZp={piece:0,salary:1,both:2}
+D.bVd=new A.ai(D.bZp,["\u0628\u0627\u0644\u0642\u0637\u0639\u0629","\u0631\u0627\u062a\u0628","\u0631\u0627\u062a\u0628 + \u0642\u0637\u0639\u0629"],A.a8("ai<d,d>"))
 D.Oa=new A.jf(0.7)
-D.bVf=new A.bZ([0,B.fa,1,B.hM,2,B.hM,3,D.Oa,4,D.Oa,5,B.Dh],y.m)
+D.bVg=new A.bZ([0,B.fa,1,B.hM,2,B.hM,3,D.Oa,4,D.Oa,5,B.Dh],y.m)
 D.aEm=new A.jf(1.7)
 D.bVX=new A.bZ([0,D.aEm,1,B.fa,2,B.fa,3,E.Df],y.m)
 D.axW=new A.ar(16,0,16,8)
 D.cDY=new A.y("\u0643\u0634\u0641 PDF: \u0627\u062e\u062a\u0631 \u0627\u0644\u0641\u062a\u0631\u0629",null,B.eC,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.c0y=new A.M(D.axW,D.cDY,null)
-D.cCc=new A.y("\u0644\u0644\u0631\u0648\u0627\u062a\u0628 \u0648\u0627\u0644\u0633\u0644\u0641 \u0641\u0642\u0637. \u0644\u0625\u0639\u0637\u0627\u0621 \u0645\u0648\u0638\u0641 \u062f\u062e\u0648\u0644\u0627\u064b \u0644\u0644\u062a\u0637\u0628\u064a\u0642: \u0627\u0644\u0645\u0632\u064a\u062f \u2190 \u0627\u0644\u0645\u0648\u0638\u0641\u0648\u0646.",null,B.av,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.cAD=new A.y("\u0644\u0644\u0631\u0648\u0627\u062a\u0628 \u0648\u0627\u0644\u0633\u0644\u0641 \u0641\u0642\u0637. \u0644\u0625\u0639\u0637\u0627\u0621 \u0645\u0648\u0638\u0641 \u062f\u062e\u0648\u0644\u0627\u064b \u0644\u0644\u062a\u0637\u0628\u064a\u0642: \u0627\u0644\u0625\u062f\u0627\u0631\u0629 \u0648\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u2190 \u0627\u0644\u0645\u0648\u0638\u0641\u0648\u0646.",null,B.av,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cMN=new A.e("workers-hint",y.O)
-D.c1h=new A.M(B.bi,D.cCc,D.cMN)
+D.c0L=new A.M(B.bi,D.cAD,D.cMN)
 D.cDB=new A.y("\u062d\u064f\u0641\u0638 \u0645\u0644\u0641 \u0627\u0644\u0643\u0634\u0641 \u0641\u064a \u0627\u0644\u062a\u0646\u0632\u064a\u0644\u0627\u062a. \u0623\u0631\u0641\u0642\u0647 \u0641\u064a \u0645\u062d\u0627\u062f\u062b\u0629 \u0627\u0644\u0639\u0627\u0645\u0644 \u0641\u064a \u0648\u0627\u062a\u0633\u0627\u0628.",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cLL=new A.e("pdf-downloaded",y.O)
 D.ckx=new A.e8(D.cDB,null,null,null,null,null,null,null,null,null,null,null,null,B.X,!1,null,null,null,B.v,D.cLL)
@@ -1758,7 +1758,7 @@ D.cy0=new A.y("\u062d\u0630\u0641 \u0646\u0647\u0627\u0626\u064a\u0627\u064b",nu
 D.cy5=new A.y("\u0627\u0644\u0633\u0637\u0631 \u0627\u0644\u0642\u062f\u064a\u0645 \u064a\u062e\u062a\u0641\u064a \u0645\u0646 \u0627\u0644\u0643\u0634\u0641\u060c \u0648\u064a\u064f\u0633\u062c\u064e\u0651\u0644 \u0627\u0644\u0635\u062d\u064a\u062d \u0628\u0646\u0641\u0633 \u0627\u0644\u062a\u0627\u0631\u064a\u062e. \u0627\u0644\u0631\u0635\u064a\u062f \u064a\u062a\u0639\u062f\u0651\u0644 \u062a\u0644\u0642\u0627\u0626\u064a\u0627\u064b.",null,B.as,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.czD=new A.y("\u062e\u0635\u0645",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cAl=new A.y("\u062d\u0641\u0638 \u0627\u0644\u062a\u0639\u062f\u064a\u0644",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.cBs=new A.y("\u0633\u0644\u0641\u0629",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.cBt=new A.y("\u0633\u0644\u0641\u0629",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cDR=new A.y("\u0625\u0636\u0627\u0641\u0629 \u0635\u0646\u0641 \u0622\u062e\u0631",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cI9=new A.e("cut-rate",y.O)
 D.cJ8=new A.e("payroll-total",y.O)
@@ -1787,4 +1787,4 @@ D.d02=new A.e("salary",y.O)
 D.d1q=new A.e("give-pieces-confirm",y.O)
 D.d1t=new A.e("pay-date",y.O)
 D.d1J=new A.e("weekly",y.O)})()};
-(a=>{a["/FLVYEI1ewRIXaYNlXUncvcrZqo="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["81lmZiQIpY/UFxm6EW4Mf2tK0p0="]=a.current})($__dart_deferred_initializers__);

@@ -70,7 +70,7 @@ case 2:return A.i(t.at(-1),w)}})
 return A.k($async$EI,w)},
 G(d){var x,w,v,u,t=this,s=null,r=A.aw(d,B.at,y.A).w
 r=r.a.a>=1100?760:560
-x=A.a([new A.da(D.bTF,t.w,new C.bIC(t),s,y.l),B.B],y.u)
+x=A.a([new A.da(D.bTG,t.w,new C.bIC(t),s,y.l),B.B],y.u)
 w=t.Q
 if(w!=null)x.push(new A.bv(w,s))
 if(!t.y&&t.Q==null&&t.x.length===0)x.push(D.aKy)
@@ -79,7 +79,7 @@ if(t.y)x.push(B.kw)
 else if(t.z)x.push(A.an(D.cAB,D.d2P,s,s,new C.bID(t),s,s))
 return A.bE(new A.dc("\u0633\u062c\u0644 \u0627\u0644\u062a\u0639\u062f\u064a\u0644\u0627\u062a",B.iZ,B.aw,s,s),s,A.aU(!0,A.ba(new A.bc(new A.aq(0,r,0,1/0),A.bs(x,s,s,B.am,s,B.P,!1),s),s,s),!0,B.D,!0,!0),s,s)}}
 C.aNz.prototype={
-G(d){var x,w,v,u,t,s,r,q,p,o,n=null,m=this.c,l=D.bW9.h(0,m.b)
+G(d){var x,w,v,u,t,s,r,q,p,o,n=null,m=this.c,l=D.bWa.h(0,m.b)
 if(l==null)l=B.aC
 x=m.a
 w=B.aC.fN(0.2)
@@ -137,9 +137,9 @@ A.hS(b.typeUniverse,JSON.parse('{"I2":{"S":[],"n":[]},"aDU":{"a4":["I2"]},"aNz":
 var y={x:A.a8("q9"),g:A.a8("A<Do>"),u:A.a8("A<n>"),A:A.a8("hk"),l:A.a8("da<d>"),q:A.a8("e<d>"),o:A.a8("dY?"),v:A.a8("~")};(function constants(){D.cW7=new A.e("log-empty",y.q)
 D.aKy=new A.bJ("\u0644\u0627 \u062a\u0648\u062c\u062f \u0639\u0645\u0644\u064a\u0627\u062a \u0641\u064a \u0627\u0644\u0633\u062c\u0644 \u0628\u0639\u062f.",D.cW7)
 D.c_0={all:0,cancel:1,stock:2,cash:3,settings:4}
-D.bTF=new A.ai(D.c_0,["\u0627\u0644\u0643\u0644","\u0627\u0644\u0625\u0644\u063a\u0627\u0621\u0627\u062a","\u0627\u0644\u0645\u062e\u0632\u0648\u0646","\u0627\u0644\u0635\u0646\u062f\u0648\u0642 \u0648\u0627\u0644\u0628\u0646\u0643","\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a"],A.a8("ai<d,d>"))
+D.bTG=new A.ai(D.c_0,["\u0627\u0644\u0643\u0644","\u0627\u0644\u0625\u0644\u063a\u0627\u0621\u0627\u062a","\u0627\u0644\u0645\u062e\u0632\u0648\u0646","\u0627\u0644\u0635\u0646\u062f\u0648\u0642 \u0648\u0627\u0644\u0628\u0646\u0643","\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a"],A.a8("ai<d,d>"))
 D.c_o={cancel:0,stock:1,cash:2,settings:3}
-D.bW9=new A.ai(D.c_o,[B.aa,B.uc,B.z,B.aC],A.a8("ai<d,a3>"))
+D.bWa=new A.ai(D.c_o,[B.aa,B.uc,B.z,B.aC],A.a8("ai<d,a3>"))
 D.cAB=new A.y("\u0639\u0631\u0636 \u0627\u0644\u0645\u0632\u064a\u062f",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.d2P=new A.e("log-more",y.q)})()};
-(a=>{a["CBj5DIyrOrVRiSg4h2GZcTOwETU="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["9DpWNBZbRKCWEaki3IU5/1HYbCE="]=a.current})($__dart_deferred_initializers__);
