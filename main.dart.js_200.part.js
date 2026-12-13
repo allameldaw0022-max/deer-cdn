@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B={
-d8C(d,e){var y,x=A.aK(A.af(e),A.ae(e),A.aC(e),0,0,0,0)
+d8N(d,e){var y,x=A.aK(A.af(e),A.ae(e),A.aC(e),0,0,0,0)
 switch(d.a){case 0:y=new A.oH(A.aK(A.af(e),A.ae(e),1,0,0,0,0),x)
 break
 case 1:y=new A.oH(A.aK(A.af(e),A.ae(e)-1,1,0,0,0,0),A.aK(A.af(e),A.ae(e),0,0,0,0,0))
@@ -16,8 +16,8 @@ C=c[62]
 B.mY.prototype={
 N(){return"StatementsPeriod."+this.b}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
-y(B.mY,A.xj)})();(function constants(){C.HO=new B.mY(0,"month")
-C.clH=new B.mY(1,"lastMonth")
-C.clI=new B.mY(2,"year")
-C.a70=new A.bX([C.HO,"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",C.clH,"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a",C.clI,"\u0647\u0630\u0647 \u0627\u0644\u0633\u0646\u0629"],A.a8("bX<mY,d>"))})()};
-(a=>{a["acKum+G0CaqrQLz3VtsOXJsXDms="]=a.current})($__dart_deferred_initializers__);
+y(B.mY,A.xk)})();(function constants(){C.HQ=new B.mY(0,"month")
+C.clO=new B.mY(1,"lastMonth")
+C.clP=new B.mY(2,"year")
+C.a73=new A.bX([C.HQ,"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",C.clO,"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a",C.clP,"\u0647\u0630\u0647 \u0627\u0644\u0633\u0646\u0629"],A.a8("bX<mY,d>"))})()};
+(a=>{a["+XVyjSp9gKL7DCb5Kn6SBH0CKW0="]=a.current})($__dart_deferred_initializers__);
