@@ -17,7 +17,7 @@ B.n_.prototype={
 N(){return"StatementsPeriod."+this.b}}
 var z=a.updateTypes([]);(function inheritance(){var y=a.inherit
 y(B.n_,A.xn)})();(function constants(){C.HW=new B.n_(0,"month")
-C.cmh=new B.n_(1,"lastMonth")
-C.cmi=new B.n_(2,"year")
-C.a76=new A.bW([C.HW,"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",C.cmh,"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a",C.cmi,"\u0647\u0630\u0647 \u0627\u0644\u0633\u0646\u0629"],A.a8("bW<n_,e>"))})()};
-(a=>{a["1B+YWPBny3t49nshzw9v6pNPT40="]=a.current})($__dart_deferred_initializers__);
+C.cmi=new B.n_(1,"lastMonth")
+C.cmj=new B.n_(2,"year")
+C.a76=new A.bW([C.HW,"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",C.cmi,"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a",C.cmj,"\u0647\u0630\u0647 \u0627\u0644\u0633\u0646\u0629"],A.a8("bW<n_,e>"))})()};
+(a=>{a["+0857tLiKZGe3kFIG2vTE74uNPw="]=a.current})($__dart_deferred_initializers__);
