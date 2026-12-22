@@ -3332,8 +3332,8 @@ D.atl=new A.a4(1,0.788235294117647,0.18823529411764706,0.17254901960784313,C.I)
 D.atF=new A.a4(1,0.6039215686274509,0.4196078431372549,0,C.I)
 D.at1=new A.a4(1,0.12156862745098039,0.47843137254901963,0.27058823529411763,C.I)
 D.a6F=new A.ai(D.y6,[D.atl,D.atF,D.at1],y.d)
-D.bYS={license:0,insurance:1,inspection:2,oil:3}
-D.bTl=new A.ai(D.bYS,["\u0627\u0644\u062a\u0631\u062e\u064a\u0635","\u0627\u0644\u062a\u0623\u0645\u064a\u0646","\u0627\u0644\u0641\u062d\u0635","\u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u0632\u064a\u062a"],y.w)
+D.bYT={license:0,insurance:1,inspection:2,oil:3}
+D.bTl=new A.ai(D.bYT,["\u0627\u0644\u062a\u0631\u062e\u064a\u0635","\u0627\u0644\u062a\u0623\u0645\u064a\u0646","\u0627\u0644\u0641\u062d\u0635","\u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u0632\u064a\u062a"],y.w)
 D.a7M=new A.M(C.ee,C.b0,null)
 D.c7A=new A.oo(C.p9,C.z,44,null)
 D.cb8=new A.B("\u0645\u0648\u0642\u0648\u0641\u0629",C.aF)
@@ -3434,10 +3434,10 @@ D.d3o=new A.d("car-save",y.O)
 D.d3r=new A.d("fleet-report",y.O)
 D.d3E=new A.d("car-odo",y.O)
 D.d3Z=new A.d("inspection-again",y.O)
-D.d4L=new A.xi(C.FP,C.o5,C.bVL,C.bJn)
+D.d4L=new A.xi(C.FP,C.o5,C.bVK,C.bJn)
 D.d8Y=new B.aKa(null)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"e7f","aVo",()=>C.aV.$1$1(new B.d2y(),y.k))
 x($,"e7h","dcK",()=>C.aV.lW(0,new B.d2A(),y.b,y.N))
 x($,"e7g","dcJ",()=>C.aV.$1$1(new B.d2z(),y.a))
 x($,"dXY","drf",()=>A.dGE())})()};
-(a=>{a["IIIUTDVUDFrwpMTmYWolGco07bQ="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["mS1cBrcEoe82g7cEpSnsaAqxjdY="]=a.current})($__dart_deferred_initializers__);

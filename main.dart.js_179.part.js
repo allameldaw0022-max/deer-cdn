@@ -2621,10 +2621,10 @@ D.btZ=x(["transport","salaries","supplies","maintenance","other"],y.s)
 D.bJS=x([],y.X)
 D.a_8=x([],y.D)
 D.a_7=x([],y.I)
-D.bZE={gold:0,cash:1}
-D.bSM=new A.ai(D.bZE,["\u0630\u0647\u0628","\u0646\u0642\u062f"],y.l)
-D.bZP={month:0,last:1,year:2,all:3}
-D.r9=new A.ai(D.bZP,["\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631","\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a","\u0647\u0630\u0647 \u0627\u0644\u0633\u0646\u0629","\u0645\u0646 \u0627\u0644\u0628\u062f\u0627\u064a\u0629"],y.l)
+D.bZH={gold:0,cash:1}
+D.bSM=new A.ai(D.bZH,["\u0630\u0647\u0628","\u0646\u0642\u062f"],y.l)
+D.bZS={month:0,last:1,year:2,all:3}
+D.r9=new A.ai(D.bZS,["\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631","\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a","\u0647\u0630\u0647 \u0627\u0644\u0633\u0646\u0629","\u0645\u0646 \u0627\u0644\u0628\u062f\u0627\u064a\u0629"],y.l)
 D.bWn=new A.bW([!1,"\u0644\u0643\u0644 \u0639\u0627\u0645\u0644",!0,"\u0644\u0643\u0644 \u0637\u0627\u062d\u0648\u0646\u0629"],A.a8("bW<D,e>"))
 D.bWu=new A.bW([0,"\u0627\u0644\u064a\u0648\u0645",7,"\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645",30,"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",31,"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a"],A.a8("bW<m,e>"))
 D.bXt=new B.a2W(null)
@@ -2636,8 +2636,8 @@ D.aKL=new A.bD("\u0623\u0636\u0641 \u0627\u0644\u0632\u0626\u0628\u0642 \u0635\u
 D.c1d=new A.M(C.ao,D.aKL,null)
 D.c1N=new B.KY(null)
 D.c1O=new B.a3U(null)
-D.bZf={sale:0,outside:1,partner_in:2}
-D.adw=new A.cE(D.bZf,3,A.a8("cE<e>"))
+D.bZh={sale:0,outside:1,partner_in:2}
+D.adw=new A.cE(D.bZh,3,A.a8("cE<e>"))
 D.cCC=new A.x("\u0627\u0644\u0641\u062a\u0631\u0629 \u062f\u064a \u0627\u062a\u0635\u0641\u0651\u0649 \u062d\u0633\u0627\u0628\u0647\u0627.",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.cla=new A.dB(D.cCC,null,null,null,null,null,null,null,null,null,null,null,null,C.T,!1,null,null,null,C.v,null)
 D.cwj=new A.x("\u062a\u0645 \u0627\u0644\u0646\u0633\u062e\u060c \u0623\u0644\u0635\u0642\u0647 \u0641\u064a \u0648\u0627\u062a\u0633\u0627\u0628.",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -2780,4 +2780,4 @@ D.d4a=new A.d("mine-settle-ok",y.O)
 D.d4g=new A.d("mill-void-reason",y.O)
 D.d4w=new A.d("mill-out",y.O)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"e5w","dcp",()=>C.aV.$1$1(new B.cWG(),y.P))})()};
-(a=>{a["bVN/3ySfV9MNHoj/o0+YJtNsAZY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["g2ihhrt8xIUOBUR91upDXNeUNF4="]=a.current})($__dart_deferred_initializers__);

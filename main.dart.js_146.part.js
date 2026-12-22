@@ -1829,8 +1829,8 @@ D.aLN=new A.cg(null,null,null,"\u0646\u0648\u0639 \u0627\u0644\u0635\u0646\u0641
 D.a__=x([],A.a8("A<BS>"))
 D.bJC=x([],A.a8("A<yZ>"))
 D.bT2=new A.bW([0,B.hM,1,E.jn,2,E.jn,3,F.O9,4,F.Oc,5,E.Dc,6,B.fc],y.m)
-D.bZz={piece:0,salary:1,both:2}
-D.bVj=new A.ai(D.bZz,["\u0628\u0627\u0644\u0642\u0637\u0639\u0629","\u0631\u0627\u062a\u0628","\u0631\u0627\u062a\u0628 + \u0642\u0637\u0639\u0629"],A.a8("ai<e,e>"))
+D.bZC={piece:0,salary:1,both:2}
+D.bVj=new A.ai(D.bZC,["\u0628\u0627\u0644\u0642\u0637\u0639\u0629","\u0631\u0627\u062a\u0628","\u0631\u0627\u062a\u0628 + \u0642\u0637\u0639\u0629"],A.a8("ai<e,e>"))
 D.Ob=new A.jj(0.7)
 D.bVm=new A.bW([0,B.fc,1,B.hM,2,B.hM,3,D.Ob,4,D.Ob,5,B.De],y.m)
 D.aEm=new A.jj(1.7)
@@ -1900,4 +1900,4 @@ D.d1A=new A.d("salary",y.O)
 D.d2W=new A.d("give-pieces-confirm",y.O)
 D.d2Z=new A.d("pay-date",y.O)
 D.d3d=new A.d("weekly",y.O)})()};
-(a=>{a["6GzPgdEgO5wnFto0t1iaXfzGygA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["8sI19au840sa+0QHHYA/Mf7NB3g="]=a.current})($__dart_deferred_initializers__);
