@@ -92,7 +92,7 @@ return A.k($async$BS,w)},
 G(d){var x,w,v,u,t,s,r,q,p,o,n,m,l,k,j=this,i=null,h=j.x,g=A.aw(d,B.au,y.w).w
 g=g.a.a>=1100?760:640
 x=y.p
-w=A.a([new A.da(D.bT4,j.w,new C.cq0(j),i,y.y),B.B],x)
+w=A.a([new A.da(D.bT5,j.w,new C.cq0(j),i,y.y),B.B],x)
 if(j.Q&&h==null)w.push(G.Bp)
 v=j.z
 if(v!=null)w.push(A.f(v,D.cOc,i,i,i,B.ch,i,i))
@@ -240,8 +240,8 @@ var y=(function rtii(){var x=A.a8
 return{S:x("b1()"),m:x("A<+(e,m)>"),p:x("A<n>"),w:x("hn"),y:x("da<e>"),x:x("+(e,m)"),h:x("axi"),O:x("d<e>"),q:x("m"),G:x("mT?"),Y:x("e0?"),H:x("~")}})();(function constants(){D.avp=new A.dc("\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u0645\u0637\u0639\u0645",B.mJ,B.da,null,null)
 D.pX=new A.at(0,20,0,8)
 D.ayn=new A.at(2,0,2,0)
-D.bZm={today:0,yesterday:1,week:2,month:3}
-D.bT4=new A.ai(D.bZm,["\u0627\u0644\u064a\u0648\u0645","\u0623\u0645\u0633","\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645","\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631"],A.a8("ai<e,e>"))
+D.bZk={today:0,yesterday:1,week:2,month:3}
+D.bT5=new A.ai(D.bZk,["\u0627\u0644\u064a\u0648\u0645","\u0623\u0645\u0633","\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645","\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631"],A.a8("ai<e,e>"))
 D.cFu=new A.x("\u0644\u0627 \u0637\u0644\u0628\u0627\u062a \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0641\u062a\u0631\u0629.",null,B.ad,null,B.aC,null,null,null,null,null,null,null,null,null,null,null,null)
 D.c1g=new A.M(B.dF,D.cFu,null)
 D.cpb=new A.R(!0,null,null,null,null,null,20,B.bT,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -255,4 +255,4 @@ D.cOc=new A.d("rr-error",y.O)
 D.cPQ=new A.d("rr-peak",y.O)
 D.cQa=new A.d("rr-avg",y.O)
 D.d3l=new A.d("rr-net",y.O)})()};
-(a=>{a["+qt1McERb0kkoMqxX6uUIcSE4t4="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["b9W387ztrniL5dNmMyV4kxeSC3M="]=a.current})($__dart_deferred_initializers__);

@@ -695,8 +695,8 @@ A.hW(b.typeUniverse,JSON.parse('{"MG":{"S":[],"n":[]},"Gi":{"S":[],"n":[]},"afD"
 var y=(function rtii(){var x=A.a8
 return{n:x("aI<r<n1>>"),U:x("aI<jp?>"),f:x("DY<e>"),r:x("hs<e>"),t:x("y<qs?>()"),I:x("A<hs<e>>"),P:x("A<AX>"),s:x("A<e>"),B:x("A<W>"),p:x("A<n>"),l:x("A<H5>"),e:x("r<n1>"),w:x("hn"),N:x("e"),k:x("Gj"),c:x("W"),O:x("d<e>"),L:x("n3"),A:x("H5"),y:x("D"),i:x("a7"),z:x("@"),o:x("qs?"),Y:x("e0?"),H:x("~")}})();(function constants(){var x=a.makeConstList
 D.aJ1=new A.aT(C.DA,32,C.aF,null,null,null)
-D.cv8=new A.x("\u0635\u0648\u0631\u0629 \u0627\u0644\u0645\u0648\u062f\u064a\u0644",null,C.aq,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-D.bzr=x([D.aJ1,C.ba,D.cv8],y.p)
+D.cv7=new A.x("\u0635\u0648\u0631\u0629 \u0627\u0644\u0645\u0648\u062f\u064a\u0644",null,C.aq,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+D.bzr=x([D.aJ1,C.ba,D.cv7],y.p)
 D.au5=new A.mj(C.O,C.eB,C.q,C.u,null,C.t,null,0,D.bzr,null)
 D.OC=new A.bG(61260,"MaterialIcons",!1)
 D.aIZ=new A.aT(C.kh,18,C.aF,null,null,null)
@@ -709,8 +709,8 @@ D.aMg=new A.cg(null,null,null,null,null,null,null,null,null,null,"\u0627\u0644\u
 D.aMn=new A.cg(null,null,null,"\u0646\u0648\u0639 \u0627\u0644\u0645\u0648\u062f\u064a\u0644 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)",null,null,null,null,null,null,"\u0642\u0645\u064a\u0635 \u0645\u062f\u0631\u0633\u064a\u060c 6\u201315",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 D.bIt=x(["\u0642\u0645\u0627\u0634","\u062e\u064a\u0627\u0637\u0629","\u0642\u0635","\u062a\u0637\u0631\u064a\u0632","\u0637\u0628\u0627\u0639\u0629","\u0633\u062a\u0631\u0627\u0633","\u0643\u064a \u0648\u062a\u063a\u0644\u064a\u0641","\u0632\u0631\u0627\u0631","\u062f\u0627\u0646\u062a\u064a\u0644","\u0633\u062d\u0627\u0628","\u0643\u0631\u062a","\u0634\u062d\u0646","\u0647\u062f\u0631","\u0645\u0635\u0627\u0631\u064a\u0641","\u0645\u0635\u0627\u0646\u0639\u0629"],y.s)
 D.bJI=x([],A.a8("A<n1>"))
-D.bZO={USD:0,TRY:1,EUR:2,CNY:3,AED:4,SAR:5,EGP:6}
-D.r8=new A.ai(D.bZO,["\u062f\u0648\u0644\u0627\u0631","\u0644\u064a\u0631\u0629 \u062a\u0631\u0643\u064a\u0629","\u064a\u0648\u0631\u0648","\u064a\u0648\u0627\u0646 \u0635\u064a\u0646\u064a","\u062f\u0631\u0647\u0645 \u0625\u0645\u0627\u0631\u0627\u062a\u064a","\u0631\u064a\u0627\u0644 \u0633\u0639\u0648\u062f\u064a","\u062c\u0646\u064a\u0647 \u0645\u0635\u0631\u064a"],A.a8("ai<e,e>"))
+D.bZN={USD:0,TRY:1,EUR:2,CNY:3,AED:4,SAR:5,EGP:6}
+D.r8=new A.ai(D.bZN,["\u062f\u0648\u0644\u0627\u0631","\u0644\u064a\u0631\u0629 \u062a\u0631\u0643\u064a\u0629","\u064a\u0648\u0631\u0648","\u064a\u0648\u0627\u0646 \u0635\u064a\u0646\u064a","\u062f\u0631\u0647\u0645 \u0625\u0645\u0627\u0631\u0627\u062a\u064a","\u0631\u064a\u0627\u0644 \u0633\u0639\u0648\u062f\u064a","\u062c\u0646\u064a\u0647 \u0645\u0635\u0631\u064a"],A.a8("ai<e,e>"))
 D.ch7=new A.dO("\u062a\u0643\u0644\u0641\u0629 \u0627\u0644\u0642\u0637\u0639\u0629 \u0627\u0644\u0648\u0627\u062d\u062f\u0629",null)
 D.chk=new A.dO("\u0633\u0639\u0631 \u0627\u0644\u0635\u0631\u0641 \u0627\u0644\u064a\u0648\u0645",null)
 D.cwy=new A.x("\u062d\u0630\u0641 \u0627\u0644\u0635\u0648\u0631\u0629",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -738,4 +738,4 @@ D.d3A=new A.d("model-cost",y.O)
 D.d3G=new A.d("model-cost-usd",y.O)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"e6W","aVl",()=>C.aV.$1$1(new B.d2_(),y.e))
 x($,"e5x","dcq",()=>A.cN(new B.cWK(),null,!1,null,null,y.t))})()};
-(a=>{a["Mi7vYNxJrwV9V6PUJxZUC8JxTf8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["WH2bRFdsjWQuEA+zyTzf+CFu3Gw="]=a.current})($__dart_deferred_initializers__);

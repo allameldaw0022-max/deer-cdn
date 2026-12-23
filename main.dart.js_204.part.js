@@ -81,7 +81,7 @@ x=x==null?s:x.a
 w=A.f(x===!0?"\u0633\u0639\u0631 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0627\u0644\u064a\u0648\u0645: "+A.u(B.i.W(r.gu(r).b*100))+" "+$.q().x:"\u0644\u0645 \u064a\u064f\u0633\u062c\u064e\u0651\u0644 \u0633\u0639\u0631 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0628\u0639\u062f",D.cSV,s,s,s,B.bH,s,s)
 v=$.q()
 u=t.y
-v=A.ak(A.b9(!1,s,t.x,!u,s,s,D.cZf,B.am,"\u0633\u0639\u0631 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0628\u0627\u0644"+v.x,!0,1,!1,new C.cJM(t),s,s,s),1,s)
+v=A.ak(A.b9(!1,s,!1,t.x,!u,s,s,D.cZf,B.am,"\u0633\u0639\u0631 \u0627\u0644\u062f\u0648\u0644\u0627\u0631 \u0628\u0627\u0644"+v.x,!0,1,!1,new C.cJM(t),s,s,s),1,s)
 x=y.u
 v=A.a([w,B.ba,D.cwz,B.S,A.aq(A.a([v,B.aX,new A.M(B.it,A.b8(B.dU,D.cKO,u?s:t.gbvj(),s),s)],x),B.a8,s,B.p,B.q,0,s,s)],x)
 w=t.z
@@ -170,4 +170,4 @@ D.cZ0=new A.d("usd-profit-sdg",y.q)
 D.cZf=new A.d("usd-rate",y.q)
 D.cZG=new A.d("usd-profit",y.q)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"e7d","d3S",()=>B.aV.lW(0,new C.d2v(),A.a8("tj"),A.a8("n_")))})()};
-(a=>{a["iX63tXW/yfn3LNZ2ScvEF/BRFYc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Y//1rPh+EKZINTHfMwf6VeMy66E="]=a.current})($__dart_deferred_initializers__);

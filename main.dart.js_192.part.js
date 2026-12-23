@@ -20,7 +20,7 @@ break A}if("cash_entry"===v){w=d.d>0?"\u0625\u064a\u062f\u0627\u0639":"\u0633\u0
 break A}if("cash_close"===v){w="\u062a\u0642\u0641\u064a\u0644 \u0627\u0644\u064a\u0648\u0645"
 break A}if("money_transfer"===v){w="\u062a\u062d\u0648\u064a\u0644"
 break A}if("tailor_order"===v){w="\u0637\u0644\u0628 \u062a\u0641\u0635\u064a\u0644"
-break A}if("tailor_pay"===v||"tailor_pay_cancel"===v){w="\u0623\u062c\u0631 \u062e\u064a\u0627\u0637"
+break A}if("tailor_pay"===v||"tailor_pay_cancel"===v){w=$.eY==="tailor"?"\u0623\u062c\u0631 \u062e\u064a\u0627\u0637":"\u0623\u062c\u0631 \u0639\u0627\u0645\u0644"
 break A}if("fixed_asset"===v||"fixed_asset_payment"===v){w="\u0623\u0635\u0644 \u062b\u0627\u0628\u062a"
 break A}if("fixed_asset_dispose"===v){w="\u0628\u064a\u0639 \u0623\u0635\u0644"
 break A}if("fixed_asset_cancel"===v){w="\u0625\u0644\u063a\u0627\u0621 \u0623\u0635\u0644"
@@ -125,7 +125,7 @@ gaux(d){var w=this.y
 if(w===$){this.a.toString
 w=this.y="cash"}return w},
 gaaU(){var w=this.gF().l(0,$.bS(),x.S).$0(),v=A.aK(A.af(w),A.ae(w),A.aC(w),0,0,0,0),u=v.cm(-864e8),t=x.T
-return A.H(["\u0627\u0644\u064a\u0648\u0645",new A.f3(v,v,t),"\u0623\u0645\u0633",new A.f3(u,u,t),"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",new A.f3(A.aK(A.af(w),A.ae(w),1,0,0,0,0),v,t),"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a",new A.f3(A.aK(A.af(w),A.ae(w)-1,1,0,0,0,0),A.aK(A.af(w),A.ae(w),0,0,0,0,0),t)],x.N,t)},
+return A.H(["\u0627\u0644\u064a\u0648\u0645",new A.f4(v,v,t),"\u0623\u0645\u0633",new A.f4(u,u,t),"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",new A.f4(A.aK(A.af(w),A.ae(w),1,0,0,0,0),v,t),"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a",new A.f4(A.aK(A.af(w),A.ae(w)-1,1,0,0,0,0),A.aK(A.af(w),A.ae(w),0,0,0,0,0),t)],x.N,t)},
 gauw(){var w,v,u=x.N,t=A.H(["cash","\u0627\u0644\u0635\u0646\u062f\u0648\u0642"],u,u)
 u=this.gF()
 w=u.B($.vv(),x.A)
@@ -372,10 +372,10 @@ w(A.iM,[B.c8v,B.c8w])})()
 A.hW(b.typeUniverse,JSON.parse('{"KF":{"S":[],"n":[]},"acl":{"a6":["KF"]}}'))
 var y={d:"\u0627\u0644\u0641\u062a\u0631\u0629 \u0641\u064a\u0647\u0627 \u0623\u0643\u062b\u0631 \u0645\u0646 5000 \u062d\u0631\u0643\u0629: \u0627\u062e\u062a\u0631 \u0641\u062a\u0631\u0629 \u0623\u0642\u0635\u0631 \u0644\u062a\u0631\u0649 \u0627\u0644\u0643\u0644."}
 var x=(function rtii(){var w=A.a8
-return{A:w("aI<q_>"),U:w("aI<jp?>"),T:w("f3<b1>"),S:w("b1()"),P:w("b71"),B:w("A<+(yw,m)>"),s:w("A<e>"),p:w("A<n>"),e:w("r<u5>"),w:w("hn"),y:w("da<e>"),x:w("dd<+(yw,m)>"),N:w("e"),O:w("d<e>"),L:w("n3"),z:w("ax<e>"),q:w("km"),Y:w("e0?"),H:w("~")}})();(function constants(){D.c_x={all:0,out:1,in:2}
+return{A:w("aI<q_>"),U:w("aI<jp?>"),T:w("f4<b1>"),S:w("b1()"),P:w("b71"),B:w("A<+(yw,m)>"),s:w("A<e>"),p:w("A<n>"),e:w("r<u5>"),w:w("hn"),y:w("da<e>"),x:w("dd<+(yw,m)>"),N:w("e"),O:w("d<e>"),L:w("n3"),z:w("ax<e>"),q:w("km"),Y:w("e0?"),H:w("~")}})();(function constants(){D.c_x={all:0,out:1,in:2}
 D.a6T=new A.ai(D.c_x,["\u0627\u0644\u0643\u0644","\u0627\u0644\u062e\u0627\u0631\u062c","\u0627\u0644\u062f\u0627\u062e\u0644"],A.a8("ai<e,e>"))
-D.cuz=new A.x("\u0644\u0627 \u062d\u0631\u0643\u0629 \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0641\u062a\u0631\u0629.",null,C.ad,null,C.aC,null,null,null,null,null,null,null,null,null,null,null,null)
-D.c0U=new A.M(C.ao,D.cuz,null)
+D.cuy=new A.x("\u0644\u0627 \u062d\u0631\u0643\u0629 \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0641\u062a\u0631\u0629.",null,C.ad,null,C.aC,null,null,null,null,null,null,null,null,null,null,null,null)
+D.c0U=new A.M(C.ao,D.cuy,null)
 D.cDF=new A.x(y.d,null,C.ch,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.c19=new A.M(C.cU,D.cDF,null)
 D.cVI=new A.d("money-closing",x.O)
@@ -384,4 +384,4 @@ D.d0x=new A.d("money-filter",x.O)
 D.d26=new A.d("money-in",x.O)
 D.d29=new A.d("money-print",x.O)
 D.d2l=new A.d("money-summary",x.O)})()};
-(a=>{a["x8A3r0Vob+kvstUI2vJL9TXacd0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["16BwkT40IR13kAFaBWHkpSA7qKA="]=a.current})($__dart_deferred_initializers__);

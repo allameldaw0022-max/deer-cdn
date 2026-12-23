@@ -70,7 +70,7 @@ case 2:return A.i(t.at(-1),w)}})
 return A.k($async$ER,w)},
 G(d){var x,w,v,u,t=this,s=null,r=A.aw(d,B.au,y.A).w
 r=r.a.a>=1100?760:560
-x=A.a([new A.da(D.bTL,t.w,new C.bJe(t),s,y.l),B.B],y.u)
+x=A.a([new A.da(D.bTM,t.w,new C.bJe(t),s,y.l),B.B],y.u)
 w=t.Q
 if(w!=null)x.push(new A.bv(w,s))
 if(!t.y&&t.Q==null&&t.x.length===0)x.push(D.aKA)
@@ -136,10 +136,10 @@ x(C.aNH,A.aB)})()
 A.hW(b.typeUniverse,JSON.parse('{"I7":{"S":[],"n":[]},"aE3":{"a6":["I7"]},"aNH":{"aB":[],"n":[]}}'))
 var y={x:A.a8("qf"),g:A.a8("A<Dr>"),u:A.a8("A<n>"),A:A.a8("hn"),l:A.a8("da<e>"),q:A.a8("d<e>"),o:A.a8("e0?"),v:A.a8("~")};(function constants(){D.cXy=new A.d("log-empty",y.q)
 D.aKA=new A.bD("\u0644\u0627 \u062a\u0648\u062c\u062f \u0639\u0645\u0644\u064a\u0627\u062a \u0641\u064a \u0627\u0644\u0633\u062c\u0644 \u0628\u0639\u062f.",D.cXy)
-D.c_c={all:0,cancel:1,stock:2,cash:3,settings:4}
-D.bTL=new A.ai(D.c_c,["\u0627\u0644\u0643\u0644","\u0627\u0644\u0625\u0644\u063a\u0627\u0621\u0627\u062a","\u0627\u0644\u0645\u062e\u0632\u0648\u0646","\u0627\u0644\u0635\u0646\u062f\u0648\u0642 \u0648\u0627\u0644\u0628\u0646\u0643","\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a"],A.a8("ai<e,e>"))
+D.c_b={all:0,cancel:1,stock:2,cash:3,settings:4}
+D.bTM=new A.ai(D.c_b,["\u0627\u0644\u0643\u0644","\u0627\u0644\u0625\u0644\u063a\u0627\u0621\u0627\u062a","\u0627\u0644\u0645\u062e\u0632\u0648\u0646","\u0627\u0644\u0635\u0646\u062f\u0648\u0642 \u0648\u0627\u0644\u0628\u0646\u0643","\u0627\u0644\u0625\u0639\u062f\u0627\u062f\u0627\u062a"],A.a8("ai<e,e>"))
 D.c_B={cancel:0,stock:1,cash:2,settings:3}
 D.bWk=new A.ai(D.c_B,[B.a9,B.ua,B.z,B.aF],A.a8("ai<e,a4>"))
 D.cBa=new A.x("\u0639\u0631\u0636 \u0627\u0644\u0645\u0632\u064a\u062f",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.d4l=new A.d("log-more",y.q)})()};
-(a=>{a["+UJ5HB+BIHLcOhpEEDQNemqu3Rk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["YXZPj0Chl7q2Oh436i+0PvkpWSs="]=a.current})($__dart_deferred_initializers__);
