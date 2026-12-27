@@ -3,6 +3,6 @@ $__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A
 B=c[0]
 C=c[2]
 A=c[82]
-var z=a.updateTypes([]);(function constants(){A.cuz=new B.w("\u0627\u0644\u0637\u0628\u0627\u0639\u0629 \u063a\u064a\u0631 \u0645\u062a\u0627\u062d\u0629 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u062c\u0647\u0627\u0632.",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-A.aej=new B.dy(A.cuz,null,null,null,null,null,null,null,null,null,null,null,null,C.T,!1,null,null,null,C.v,null)})()};
-(a=>{a["o1LiZtRKh29tWv557lXYP2SnAWc="]=a.current})($__dart_deferred_initializers__);
+var z=a.updateTypes([]);(function constants(){A.cuP=new B.w("\u0627\u0644\u0637\u0628\u0627\u0639\u0629 \u063a\u064a\u0631 \u0645\u062a\u0627\u062d\u0629 \u0641\u064a \u0647\u0630\u0627 \u0627\u0644\u062c\u0647\u0627\u0632.",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+A.aeq=new B.dy(A.cuP,null,null,null,null,null,null,null,null,null,null,null,null,C.T,!1,null,null,null,C.v,null)})()};
+(a=>{a["pNIpgpielALRI70FEkAANHEnnXE="]=a.current})($__dart_deferred_initializers__);

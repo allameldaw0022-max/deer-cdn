@@ -1,8 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C
+$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B
 A=c[0]
-B=c[2]
-C=c[113]
-var z=a.updateTypes([]);(function constants(){C.PK=new A.cg(null,null,null,"\u0631\u0642\u0645 \u0627\u0644\u062a\u0644\u0641\u0648\u0646 (\u0644\u0644\u0648\u0627\u062a\u0633\u0627\u0628)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
-C.af9=new A.R(!0,B.J,null,null,null,null,12,B.a5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)})()};
-(a=>{a["W++r/D0cQoPCEnzY+SXxyInhGXs="]=a.current})($__dart_deferred_initializers__);
+B=c[117]
+var z=a.updateTypes([]);(function constants(){B.PR=new A.cg(null,null,null,"\u0631\u0642\u0645 \u0627\u0644\u062a\u0644\u0641\u0648\u0646 (\u0644\u0644\u0648\u0627\u062a\u0633\u0627\u0628)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)})()};
+(a=>{a["LRMo0erq05XhFYGFX6LDWvHd7mQ="]=a.current})($__dart_deferred_initializers__);
