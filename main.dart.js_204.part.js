@@ -1360,8 +1360,8 @@ D.aNR=new A.cg(null,null,null,"\u0627\u0633\u0645 \u0627\u0644\u0639\u0627\u0645
 D.aO3=new A.cg(null,null,null,"\u0639\u0644\u0627\u0645\u062a\u0647 \u0639\u0644\u0649 \u0627\u0644\u0634\u0648\u0627\u0644\u0627\u062a (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 D.bLZ=x([],y.X)
 D.a0f=x([],y.D)
-D.c10={gold:0,cash:1}
-D.bUR=new A.ak(D.c10,["\u0630\u0647\u0628","\u0646\u0642\u062f"],A.a8("ak<e,e>"))
+D.c1_={gold:0,cash:1}
+D.bUR=new A.ak(D.c1_,["\u0630\u0647\u0628","\u0646\u0642\u062f"],A.a8("ak<e,e>"))
 D.bYx=new A.bT([!1,"\u0644\u0643\u0644 \u0639\u0627\u0645\u0644",!0,"\u0644\u0643\u0644 \u0637\u0627\u062d\u0648\u0646\u0629"],A.a8("bT<C,e>"))
 D.bYH=new A.bT([0,"\u0627\u0644\u064a\u0648\u0645",7,"\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645",30,"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",31,"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a"],A.a8("bT<m,e>"))
 D.bZI=new B.a4f(null)
@@ -1436,4 +1436,4 @@ D.daJ=new A.d("mills-no-mercury",y.O)
 D.dbK=new A.d("mills-mines",y.O)
 D.dcv=new A.d("mill-void-reason",y.O)
 D.dcO=new A.d("mill-out",y.O)})()};
-(a=>{a["EOeFAJVgrUHPN1ZLz+S3aY0Xm9k="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["p22ZYiG0KDyCzIfd0EK4Hw3x5vo="]=a.current})($__dart_deferred_initializers__);

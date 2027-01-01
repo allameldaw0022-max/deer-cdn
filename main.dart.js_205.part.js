@@ -1512,8 +1512,8 @@ D.rx=new A.ak(D.c1c,["\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631","\u0627
 D.bYD=new A.bT([!1,"\u0645\u0646 \u0627\u0644\u0635\u0646\u062f\u0648\u0642 \u0623\u0648 \u0627\u0644\u0628\u0646\u0643",!0,"\u0645\u0646 \u0627\u0644\u0645\u062e\u0632\u0648\u0646"],A.a8("bT<C,e>"))
 D.bZO=new B.Bp(null,"equipment",null)
 D.bZP=new B.Bp(null,"mine",null)
-D.c0A={sale:0,outside:1,partner_in:2}
-D.aeE=new A.cB(D.c0A,3,A.a8("cB<e>"))
+D.c0z={sale:0,outside:1,partner_in:2}
+D.aeE=new A.cB(D.c0z,3,A.a8("cB<e>"))
 D.cHi=new A.v("\u0627\u0644\u0641\u062a\u0631\u0629 \u062f\u064a \u0627\u062a\u0635\u0641\u0651\u0649 \u062d\u0633\u0627\u0628\u0647\u0627.",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.coS=new A.dk(D.cHi,null,null,null,null,null,null,null,null,null,null,null,null,C.M,!1,null,null,null,C.v,null)
 D.cxj=new A.v("\u0625\u0644\u063a\u0627\u0621 \u0627\u0644\u0628\u064a\u0639",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -1592,4 +1592,4 @@ D.dc7=new A.d("mine-entry-grams",y.O)
 D.dcg=new A.d("equipment-new",y.O)
 D.dcn=new A.d("mine-settle-ok",y.O)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"ejK","doO",()=>C.aQ.$1$1(new B.d6L(),y.P))})()};
-(a=>{a["h3ink+G5naYYJ17BumlfVgKYwR8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["Ls8J8mktVByDuzSVbIWRlJVxO/w="]=a.current})($__dart_deferred_initializers__);

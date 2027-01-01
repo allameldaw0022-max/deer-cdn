@@ -724,8 +724,8 @@ D.aO0=new A.cg(null,null,null,null,null,null,null,null,null,null,"\u0627\u0644\u
 D.aO7=new A.cg(null,null,null,"\u0646\u0648\u0639 \u0627\u0644\u0645\u0648\u062f\u064a\u0644 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)",null,null,null,null,null,null,"\u0642\u0645\u064a\u0635 \u0645\u062f\u0631\u0633\u064a\u060c 6\u201315",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 D.bKs=x(["\u0642\u0645\u0627\u0634","\u062e\u064a\u0627\u0637\u0629","\u0642\u0635","\u062a\u0637\u0631\u064a\u0632","\u0637\u0628\u0627\u0639\u0629","\u0633\u062a\u0631\u0627\u0633","\u0643\u064a \u0648\u062a\u063a\u0644\u064a\u0641","\u0632\u0631\u0627\u0631","\u062f\u0627\u0646\u062a\u064a\u0644","\u0633\u062d\u0627\u0628","\u0643\u0631\u062a","\u0634\u062d\u0646","\u0647\u062f\u0631","\u0645\u0635\u0627\u0631\u064a\u0641","\u0645\u0635\u0627\u0646\u0639\u0629"],y.s)
 D.bLN=x([],A.a8("B<nk>"))
-D.c17={USD:0,TRY:1,EUR:2,CNY:3,AED:4,SAR:5,EGP:6}
-D.rw=new A.ak(D.c17,["\u062f\u0648\u0644\u0627\u0631","\u0644\u064a\u0631\u0629 \u062a\u0631\u0643\u064a\u0629","\u064a\u0648\u0631\u0648","\u064a\u0648\u0627\u0646 \u0635\u064a\u0646\u064a","\u062f\u0631\u0647\u0645 \u0625\u0645\u0627\u0631\u0627\u062a\u064a","\u0631\u064a\u0627\u0644 \u0633\u0639\u0648\u062f\u064a","\u062c\u0646\u064a\u0647 \u0645\u0635\u0631\u064a"],A.a8("ak<e,e>"))
+D.c16={USD:0,TRY:1,EUR:2,CNY:3,AED:4,SAR:5,EGP:6}
+D.rw=new A.ak(D.c16,["\u062f\u0648\u0644\u0627\u0631","\u0644\u064a\u0631\u0629 \u062a\u0631\u0643\u064a\u0629","\u064a\u0648\u0631\u0648","\u064a\u0648\u0627\u0646 \u0635\u064a\u0646\u064a","\u062f\u0631\u0647\u0645 \u0625\u0645\u0627\u0631\u0627\u062a\u064a","\u0631\u064a\u0627\u0644 \u0633\u0639\u0648\u062f\u064a","\u062c\u0646\u064a\u0647 \u0645\u0635\u0631\u064a"],A.a8("ak<e,e>"))
 D.ckz=new A.dV("\u062a\u0643\u0644\u0641\u0629 \u0627\u0644\u0642\u0637\u0639\u0629 \u0627\u0644\u0648\u0627\u062d\u062f\u0629",null)
 D.ckM=new A.dV("\u0633\u0639\u0631 \u0627\u0644\u0635\u0631\u0641 \u0627\u0644\u064a\u0648\u0645",null)
 D.cAz=new A.v("\u062d\u0630\u0641 \u0627\u0644\u0635\u0648\u0631\u0629",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -753,4 +753,4 @@ D.dbI=new A.d("model-cost",y.O)
 D.dbP=new A.d("model-cost-usd",y.O)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"elh","aY9",()=>C.aQ.$1$1(new B.ddP(),y.e))
 x($,"ejL","doP",()=>A.cH(new B.d6P(),null,!1,null,null,y.t))})()};
-(a=>{a["ZXfqojh+3Lm51KXqdP3+Bv2dzMk="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["4FSrWOlhh/trW1w6NMJ8rS32AYQ="]=a.current})($__dart_deferred_initializers__);

@@ -241,8 +241,8 @@ var y=(function rtii(){var x=A.a8
 return{S:x("aW()"),m:x("B<+(e,m)>"),p:x("B<n>"),w:x("fS"),y:x("cN<e>"),x:x("+(e,m)"),h:x("azr"),O:x("d<e>"),q:x("m"),G:x("mj?"),Y:x("dN?"),H:x("~")}})();(function constants(){D.ax7=new A.d9("\u062a\u0642\u0631\u064a\u0631 \u0627\u0644\u0645\u0637\u0639\u0645",B.mZ,B.da,null,null)
 D.qm=new A.ar(0,20,0,8)
 D.aA3=new A.ar(2,0,2,0)
-D.c0F={today:0,yesterday:1,week:2,month:3}
-D.bVc=new A.ak(D.c0F,["\u0627\u0644\u064a\u0648\u0645","\u0623\u0645\u0633","\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645","\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631"],A.a8("ak<e,e>"))
+D.c0E={today:0,yesterday:1,week:2,month:3}
+D.bVc=new A.ak(D.c0E,["\u0627\u0644\u064a\u0648\u0645","\u0623\u0645\u0633","\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645","\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631"],A.a8("ak<e,e>"))
 D.cKG=new A.v("\u0644\u0627 \u0637\u0644\u0628\u0627\u062a \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0641\u062a\u0631\u0629.",null,B.ac,null,B.ay,null,null,null,null,null,null,null,null,null,null,null,null)
 D.c3H=new A.L(B.dE,D.cKG,null)
 D.cuv=new A.T(!0,B.jn,null,null,null,null,null,B.a5,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
@@ -255,4 +255,4 @@ D.cU8=new A.d("rr-error",y.O)
 D.cW_=new A.d("rr-peak",y.O)
 D.cWn=new A.d("rr-avg",y.O)
 D.dbr=new A.d("rr-net",y.O)})()};
-(a=>{a["wr2LMgvc1G/BIe3A6PqiU6aCthY="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["HrI/XrYK5axNIXOW9159cNtRWd4="]=a.current})($__dart_deferred_initializers__);

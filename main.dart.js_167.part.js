@@ -1366,7 +1366,7 @@ x=A.a([new A.fA(A.a([u.$2$b("\u0627\u0644\u0631\u0635\u064a\u062f",!0),u.$2$b("\
 B.e.v(x,r.z)
 s=r.a
 x.push(new A.fA(A.a([u.$2$b(A.t(s.a),!0),u.$2$b(A.t(s.b),!0),u.$2$b(A.t(s.c),!0),u.$1(""),u.$1(""),u.$3$b$center("\u0627\u0644\u0645\u062c\u0645\u0648\u0639",!0,!1),u.$1("")],o),!1,F.kd))
-x=A.a([n,new A.cV(q,8,q),m,new A.cV(q,8,q),A.v9(v,x,D.bVa)],o)
+x=A.a([n,new A.cV(q,8,q),m,new A.cV(q,8,q),A.v9(v,x,D.bV9)],o)
 if(t.c.length===0)B.e.v(x,A.a([new A.cV(q,6,q),p.$2$color("\u0644\u0627 \u062a\u0648\u062c\u062f \u062d\u0631\u0643\u0627\u062a \u0641\u064a \u0647\u0630\u0647 \u0627\u0644\u0641\u062a\u0631\u0629.",B.bJ)],o))
 if(t.d)B.e.v(x,A.a([new A.cV(q,6,q),p.$2$color("\u0627\u0644\u0641\u062a\u0631\u0629 \u0641\u064a\u0647\u0627 \u0623\u0643\u062b\u0631 \u0645\u0646 1000 \u062d\u0631\u0643\u0629: \u0639\u064f\u0631\u0636\u062a \u0623\u0648\u0644 1000. \u0627\u062e\u062a\u0631 \u0641\u062a\u0631\u0629 \u0623\u0642\u0635\u0631.",B.bJ)],o))
 x.push(new A.cV(q,12,q))
@@ -1977,9 +1977,9 @@ D.aMQ=new A.cg(null,null,null,"\u0627\u0644\u0639\u062f\u062f",null,null,null,nu
 D.aNv=new A.cg(null,null,null,"\u0646\u0648\u0639 \u0627\u0644\u0635\u0646\u0641",null,null,null,null,null,null,null,null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 D.a07=x([],A.a8("B<Cr>"))
 D.bLG=x([],A.a8("B<zq>"))
-D.bVa=new A.bT([0,B.i1,1,E.jy,2,E.jy,3,F.P0,4,F.P3,5,E.DX,6,B.fn],y.m)
-D.c0W={piece:0,salary:1,both:2}
-D.bXs=new A.ak(D.c0W,["\u0628\u0627\u0644\u0642\u0637\u0639\u0629","\u0631\u0627\u062a\u0628","\u0631\u0627\u062a\u0628 + \u0642\u0637\u0639\u0629"],A.a8("ak<e,e>"))
+D.bV9=new A.bT([0,B.i1,1,E.jy,2,E.jy,3,F.P0,4,F.P3,5,E.DX,6,B.fn],y.m)
+D.c0V={piece:0,salary:1,both:2}
+D.bXs=new A.ak(D.c0V,["\u0628\u0627\u0644\u0642\u0637\u0639\u0629","\u0631\u0627\u062a\u0628","\u0631\u0627\u062a\u0628 + \u0642\u0637\u0639\u0629"],A.a8("ak<e,e>"))
 D.P2=new A.jA(0.7)
 D.bXv=new A.bT([0,B.fn,1,B.i1,2,B.i1,3,D.P2,4,D.P2,5,B.DZ],y.m)
 D.aFZ=new A.jA(1.7)
@@ -2049,4 +2049,4 @@ D.daS=new A.d("wage-fx-total",y.O)
 D.daY=new A.d("give-pieces-confirm",y.O)
 D.db0=new A.d("pay-date",y.O)
 D.dbi=new A.d("weekly",y.O)})()};
-(a=>{a["i6rHbZeYVb0CGDaw+CQW5vPF6aI="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["CrulHZGSb+CfFRnKs3e8e6XpNZw="]=a.current})($__dart_deferred_initializers__);

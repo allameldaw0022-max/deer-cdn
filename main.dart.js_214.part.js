@@ -3697,7 +3697,7 @@ Ak=c[31]
 Al=c[26]
 B.a0h.prototype={
 Y(){var w=x.N
-return new B.aHn(A.G(w,x.jV),new A.V(C.H,$.Y()),C.bXM,A.G(w,w))}}
+return new B.aHn(A.G(w,x.jV),new A.V(C.H,$.Y()),C.bXN,A.G(w,w))}}
 B.aHn.prototype={
 ar(){var w,v
 this.ed()
@@ -11143,7 +11143,7 @@ i=A.J(o.c,"-","/")
 i=v.$3$center$color(i,!0,n?C.bJ:e)
 n=n?C.bJ:e
 u.push(new A.fA(A.a([p,m,l,k,j,g,i,v.$3$center$color(""+o.b,!0,n)],a0),!1,C.ea))}u.push(new A.fA(A.a([v.$3$b$center(A.t(w.gUo()),!0,!0),v.$3$b$center(A.t(w.gmP()),!0,!0),v.$3$b$center(A.t(w.ga5r()),!0,!0),v.$3$b$center(A.t(w.ga6q()),!0,!0),v.$1(""),v.$2$b("\u0627\u0644\u0645\u062c\u0645\u0648\u0639 ("+w.gqE().gB(0)+" \u0641\u0627\u062a\u0648\u0631\u0629)",!0),v.$1(""),v.$1("")],a0),!1,C.ea))
-a1.push(A.v9(e,u,D.bY5))}if(a2.length-w.gqE().gB(0)>0)a1.push(new A.iR(D.azb,d.$2$color("\u0627\u0644\u0641\u0648\u0627\u062a\u064a\u0631 \u0627\u0644\u0645\u0644\u063a\u0627\u0629 ("+(a2.length-w.gqE().gB(0))+") \u0631\u0645\u0627\u062f\u064a\u0629 \u0648\u0644\u0627 \u062a\u062f\u062e\u0644 \u0627\u0644\u0645\u062c\u0645\u0648\u0639.",C.bJ)))
+a1.push(A.v9(e,u,D.bY6))}if(a2.length-w.gqE().gB(0)>0)a1.push(new A.iR(D.azb,d.$2$color("\u0627\u0644\u0641\u0648\u0627\u062a\u064a\u0631 \u0627\u0644\u0645\u0644\u063a\u0627\u0629 ("+(a2.length-w.gqE().gB(0))+") \u0631\u0645\u0627\u062f\u064a\u0629 \u0648\u0644\u0627 \u062a\u062f\u062e\u0644 \u0627\u0644\u0645\u062c\u0645\u0648\u0639.",C.bJ)))
 return a1},
 $S:69}
 B.d9g.prototype={
@@ -13656,12 +13656,12 @@ D.a7B=new A.bT([D.vG,"\u0645\u0628\u064a\u0639\u0627\u062a \u062d\u0633\u0628 \u
 D.bUW=new A.bT([0,C.P_,1,F.jy,2,C.vf],x.fb)
 D.c1D={safe:0}
 D.a7G=new A.ak(D.c1D,["\u0627\u0644\u062e\u0632\u0646\u0629"],x.E)
-D.c0b={sale:0,purchase:1,products:2,customers:3,suppliers:4,expenses:5,cashbox:6,reports:7,receivables:8,inventory:9,invoices:10,backup:11,settings:12,employees:13,subscription:14,expiry:15,notifications:16,purchase_history:17,sync:18,support:19,branches:20,printer:21,tax:22,transfer:23,offset:24,bulk_prices:25,import_products:26,audit:27}
-D.bVH=new A.ak(D.c0b,["\u0627\u0644\u0645\u0628\u064a\u0639\u0627\u062a","\u0627\u0644\u0645\u0634\u062a\u0631\u064a\u0627\u062a","\u0627\u0644\u0645\u0646\u062a\u062c\u0627\u062a","\u0627\u0644\u0639\u0645\u0644\u0627\u0621","\u0627\u0644\u0645\u0648\u0631\u062f\u0648\u0646","\u0627\u0644\u0645\u0635\u0631\u0648\u0641\u0627\u062a","\u0627\u0644\u0635\u0646\u062f\u0648\u0642","\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631","\u0627\u0644\u062f\u064a\u0648\u0646","\u0627\u0644\u0645\u062e\u0632\u0648\u0646","\u0627\u0644\u0641\u0648\u0627\u062a\u064a\u0631","\u0627\u0644\u0646\u0633\u062e \u0627\u0644\u0627\u062d\u062a\u064a\u0627\u0637\u064a","\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0627\u0644\u0645\u062a\u062c\u0631","\u0627\u0644\u0645\u0648\u0638\u0641\u0648\u0646","\u0627\u0644\u0627\u0634\u062a\u0631\u0627\u0643","\u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0627\u062a","\u0627\u0644\u0625\u0634\u0639\u0627\u0631\u0627\u062a","\u0633\u062c\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u064a\u0627\u062a","\u0627\u0644\u0645\u0632\u0627\u0645\u0646\u0629","\u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0641\u0646\u064a","\u0627\u0644\u0641\u0631\u0648\u0639","\u0627\u0644\u0637\u0627\u0628\u0639\u0629","\u0627\u0644\u0636\u0631\u0627\u0626\u0628","\u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0645\u062e\u0632\u0648\u0646","\u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u0628\u064a\u0646 \u0627\u0644\u0639\u0645\u0644\u0627\u0621 \u0648\u0627\u0644\u0645\u0648\u0631\u062f\u064a\u0646","\u062a\u0639\u062f\u064a\u0644 \u0627\u0644\u0623\u0633\u0639\u0627\u0631","\u0627\u0633\u062a\u064a\u0631\u0627\u062f \u0627\u0644\u0623\u0635\u0646\u0627\u0641","\u0641\u062d\u0635 \u0627\u0644\u064a\u0648\u0645"],x.E)
+D.c0a={sale:0,purchase:1,products:2,customers:3,suppliers:4,expenses:5,cashbox:6,reports:7,receivables:8,inventory:9,invoices:10,backup:11,settings:12,employees:13,subscription:14,expiry:15,notifications:16,purchase_history:17,sync:18,support:19,branches:20,printer:21,tax:22,transfer:23,offset:24,bulk_prices:25,import_products:26,audit:27}
+D.bVH=new A.ak(D.c0a,["\u0627\u0644\u0645\u0628\u064a\u0639\u0627\u062a","\u0627\u0644\u0645\u0634\u062a\u0631\u064a\u0627\u062a","\u0627\u0644\u0645\u0646\u062a\u062c\u0627\u062a","\u0627\u0644\u0639\u0645\u0644\u0627\u0621","\u0627\u0644\u0645\u0648\u0631\u062f\u0648\u0646","\u0627\u0644\u0645\u0635\u0631\u0648\u0641\u0627\u062a","\u0627\u0644\u0635\u0646\u062f\u0648\u0642","\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631","\u0627\u0644\u062f\u064a\u0648\u0646","\u0627\u0644\u0645\u062e\u0632\u0648\u0646","\u0627\u0644\u0641\u0648\u0627\u062a\u064a\u0631","\u0627\u0644\u0646\u0633\u062e \u0627\u0644\u0627\u062d\u062a\u064a\u0627\u0637\u064a","\u0625\u0639\u062f\u0627\u062f\u0627\u062a \u0627\u0644\u0645\u062a\u062c\u0631","\u0627\u0644\u0645\u0648\u0638\u0641\u0648\u0646","\u0627\u0644\u0627\u0634\u062a\u0631\u0627\u0643","\u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0627\u062a","\u0627\u0644\u0625\u0634\u0639\u0627\u0631\u0627\u062a","\u0633\u062c\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u064a\u0627\u062a","\u0627\u0644\u0645\u0632\u0627\u0645\u0646\u0629","\u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0641\u0646\u064a","\u0627\u0644\u0641\u0631\u0648\u0639","\u0627\u0644\u0637\u0627\u0628\u0639\u0629","\u0627\u0644\u0636\u0631\u0627\u0626\u0628","\u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0645\u062e\u0632\u0648\u0646","\u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u0628\u064a\u0646 \u0627\u0644\u0639\u0645\u0644\u0627\u0621 \u0648\u0627\u0644\u0645\u0648\u0631\u062f\u064a\u0646","\u062a\u0639\u062f\u064a\u0644 \u0627\u0644\u0623\u0633\u0639\u0627\u0631","\u0627\u0633\u062a\u064a\u0631\u0627\u062f \u0627\u0644\u0623\u0635\u0646\u0627\u0641","\u0641\u062d\u0635 \u0627\u0644\u064a\u0648\u0645"],x.E)
 D.aFT=new A.SJ(26)
 D.bVL=new A.bT([0,C.fn,1,F.jy,2,C.fn,3,C.vf,4,D.aFT],x.fb)
-D.c0L={capital:0,diff:1}
-D.bVV=new A.ak(D.c0L,["\u0641\u0644\u0648\u0633 \u0642\u062f\u064a\u0645\u0629 \u0623\u0648 \u0633\u062d\u0628 (\u0631\u0623\u0633 \u0645\u0627\u0644)","\u0639\u062c\u0632 \u0623\u0648 \u0632\u064a\u0627\u062f\u0629"],x.E)
+D.c0K={capital:0,diff:1}
+D.bVV=new A.ak(D.c0K,["\u0641\u0644\u0648\u0633 \u0642\u062f\u064a\u0645\u0629 \u0623\u0648 \u0633\u062d\u0628 (\u0631\u0623\u0633 \u0645\u0627\u0644)","\u0639\u062c\u0632 \u0623\u0648 \u0632\u064a\u0627\u062f\u0629"],x.E)
 D.aG2=new A.jA(1.8)
 D.bXu=new A.bT([0,C.fn,1,F.DX,2,F.jy,3,D.aG2,4,C.fn,5,C.OX],x.fb)
 D.c_M={"\u062f\u0648\u0644\u0627\u0631":0,"\u062f\u0631\u0647\u0645":1,"\u0631\u064a\u0627\u0644 \u0633\u0639\u0648\u062f\u064a":2,"\u064a\u0648\u0627\u0646 \u0635\u064a\u0646\u064a":3,"\u064a\u0648\u0631\u0648":4,"\u062c\u0646\u064a\u0647 \u0645\u0635\u0631\u064a":5,"\u0644\u064a\u0631\u0629 \u062a\u0631\u0643\u064a\u0629":6,"\u062c\u0646\u064a\u0647 \u0633\u0648\u062f\u0627\u0646\u064a":7}
@@ -13672,7 +13672,7 @@ D.rV=new B.pM(2,"month")
 D.adO=new B.pM(3,"lastMonth")
 D.p2=new B.pM(4,"custom")
 D.a7Z=new A.bT([D.rU,"\u0627\u0644\u064a\u0648\u0645",D.zg,"\u0622\u062e\u0631 7 \u0623\u064a\u0627\u0645",D.rV,"\u0647\u0630\u0627 \u0627\u0644\u0634\u0647\u0631",D.adO,"\u0627\u0644\u0634\u0647\u0631 \u0627\u0644\u0645\u0627\u0636\u064a",D.p2,"\u0641\u062a\u0631\u0629 \u0645\u062d\u062f\u062f\u0629"],A.a8("bT<pM,e>"))
-D.bY5=new A.bT([0,F.jy,1,F.jy,2,F.jy,3,C.i1,4,C.qx,5,C.DZ,6,C.i1,7,C.P1],x.ju)
+D.bY6=new A.bT([0,F.jy,1,F.jy,2,F.jy,3,C.i1,4,C.qx,5,C.DZ,6,C.i1,7,C.P1],x.ju)
 D.bYh=new A.bT([0,C.fn,1,F.jy,2,C.vf,3,C.fn],x.ju)
 D.bYw=new A.bT([!1,"\u0632\u064a\u0627\u062f\u0629",!0,"\u062a\u062e\u0641\u064a\u0636"],x.fG)
 D.bYz=new A.bT([!1,"\u0628\u0627\u0644\u0627\u0633\u0645",!0,"\u0627\u0644\u0623\u0639\u0644\u0649 \u0642\u064a\u0645\u0629 \u0623\u0648\u0644\u0627\u064b"],x.fG)
@@ -13766,14 +13766,14 @@ D.c_H={local_not_understood:0,not_understood:1,no_speech:2}
 D.clz=new A.cB(D.c_H,3,x.M)
 D.c1A={not_understood:0,no_speech:1,ai_budget:2}
 D.clF=new A.cB(D.c1A,3,x.M)
-D.c15={ton:0,sack:1,bar:2,thousand:3,m2:4,m3:5,load:6,truck:7,sheet:8,bundle:9,gallon:10,foot:11,meter:12}
-D.clG=new A.cB(D.c15,13,x.M)
+D.c14={ton:0,sack:1,bar:2,thousand:3,m2:4,m3:5,load:6,truck:7,sheet:8,bundle:9,gallon:10,foot:11,meter:12}
+D.clG=new A.cB(D.c14,13,x.M)
 D.c_f={"\u062d\u0628\u0647":0,"\u062d\u0628\u0627\u062a":1,"\u0642\u0637\u0639\u0647":2,"\u0642\u0637\u0639":3,"\u0639\u062f\u062f":4,"\u0648\u062d\u062f\u0647":5,pc:6,pcs:7,piece:8,pieces:9,ea:10,each:11,unit:12,no:13,nos:14}
 D.clY=new A.cB(D.c_f,15,x.M)
 D.c1i={"not-allowed":0,"no-speech":1}
 D.cmk=new A.cB(D.c1i,2,x.M)
-D.c0P={network:0,server_error:1,understanding_failed:2,not_configured:3,internal:4,paused:5}
-D.aeF=new A.cB(D.c0P,6,x.M)
+D.c0O={network:0,server_error:1,understanding_failed:2,not_configured:3,internal:4,paused:5}
+D.aeF=new A.cB(D.c0O,6,x.M)
 D.cnQ=new A.b1(24,null,null,null)
 D.cJZ=new A.v("\u0623\u064f\u0644\u063a\u064a\u062a \u0627\u0644\u0645\u0637\u0627\u0628\u0642\u0629\u060c \u0648\u0631\u062c\u0639 \u0627\u0644\u0631\u0635\u064a\u062f \u0643\u0645\u0627 \u0643\u0627\u0646 \u0642\u0628\u0644\u0647\u0627.",null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 D.coD=new A.dk(D.cJZ,null,null,null,null,null,null,null,null,null,null,null,null,C.M,!1,null,null,null,C.v,null)
@@ -14107,4 +14107,4 @@ w($,"ekr","Qs",()=>C.aQ.$1$1(new B.d9c(),x.e0))
 w($,"ekp","dfH",()=>C.aQ.kg(0,new B.d9a(),x.hl,x.N))
 w($,"ej9","dI9",()=>A.cH(new B.d57(),null,!1,null,null,x.kZ))
 w($,"elI","dIx",()=>A.cH(new B.deC(),null,!1,null,null,x.lI))})()};
-(a=>{a["l4UeClMlb/UtEhHQkSdUQ3pkjl8="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["vw0xi4CR3E4xBXsXFkKP6DCIfek="]=a.current})($__dart_deferred_initializers__);
